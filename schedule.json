@@ -1,612 +1,1142 @@
 {
-  "note": "One entry per reel. when = India time. video = a file in media/. platforms: ig (Instagram) and/or fb (Facebook Page). ig_collaborators = Instagram usernames invited as collaborators (max 3). Claude adds the week's reels here every Saturday after Imran approves them. Set \"paused\": true to hold one back.",
-  "posts": [
-    {
-      "id": "test-001",
-      "when": "2026-12-31T23:00:00+05:30",
-      "title": "Test reel (never published: only used by the 'check' test)",
-      "series": "test",
-      "test": true,
-      "video": "media/test-001.mp4",
-      "platforms": [
-        "ig"
-      ],
-      "ig_collaborators": [
-        "i.m.imran"
-      ],
-      "caption": "Test only. Not for publishing.",
-      "paused": false
-    },
-    {
-      "id": "inhand-12l",
-      "when": "2026-11-03T19:00:00+05:30",
-      "title": "Real In-Hand: ₹12 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/reel-inhand-12l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "₹12 lakh CTC. Zero income tax. So why only ₹78,268 a month? 👀\n\nThe bonus comes once a year (if targets are met), employer PF and gratuity come later, and your own PF is cut every month.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
-    },
-    {
-      "id": "inhand-18l",
-      "when": "2026-11-04T19:00:00+05:30",
-      "title": "Real In-Hand: ₹18 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/reel-inhand-18l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "₹18 lakh CTC = ₹1.5 lakh a month? Only ₹1,08,159 actually reaches your bank. 👀\n\nBonus once a year, PF and gratuity later, ₹9,347 tax every month. Your CTC is not your salary.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
-    },
-    {
-      "id": "inhand-6l",
-      "when": "2026-11-05T19:00:00+05:30",
-      "title": "Real In-Hand: ₹6 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/reel-inhand-6l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "₹6 lakh CTC = ₹50,000 a month? Not quite: ₹39,038 reaches your bank. 👀\n\nNo income tax at all, and still ₹11,000 a month of your CTC never shows up in your account. Here's where it goes.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
-    },
-    {
-      "id": "inhand-25l",
-      "when": "2026-11-06T19:00:00+05:30",
-      "title": "Real In-Hand: ₹25 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/reel-inhand-25l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "₹25 lakh CTC. ₹2,08,333 a month on paper. ₹1,42,847 in your bank. 👀\n\nThat's 69% of the headline. Before you accept an offer, know your real number.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
-    },
-    {
-      "id": "pod-ep1",
-      "when": "2026-11-09T11:00:00+05:30",
-      "title": "Podcast ep 1: CTC Chacha and the One-Lakh Lie",
-      "series": "podcast",
-      "video": "media/pod-ep1-full.mp4",
-      "platforms": [
-        "ig"
-      ],
-      "caption": "🎙️ The Job Offer Detective Podcast, episode 1: CTC Chacha and the One-Lakh Lie\n\nCTC Chacha has told the whole building that his bhatija Bunty earns ₹1 lakh a month. The offer says ₹12 LPA. The Detective opens the case file: how much actually reaches Bunty's bank?\n\nYour host, The Job Offer Detective, is a real person: the creator of Job Shift Careers. CTC Chacha is a made-up guest.\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend whose family announces everyone's salary 😄\n\n#TheJobOfferDetective #Podcast #CTC #InHandSalary #SalaryIndia",
-      "thumb_ms": 2500
-    },
-    {
-      "id": "w1-genie-hero",
-      "when": "2026-11-09T19:00:00+05:30",
-      "title": "Genie's 3 wishes: hero",
-      "series": "genie",
-      "video": "media/w1-1-genie-hero.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "Your boss won't answer it. HR won't answer it. Genie will. 🪔\n\nAsk Genie has 500 answers we've already checked: offers, notice periods, tax, resigning and more. Not in there? Make a wish ✨ and Genie answers your work question with AI. 3 wishes every month.\n\nFirst 100 members get their first year free: link in bio.\n\nSend this to a friend whose HR never replies.\n\n#AskGenie #JobSwitch #FullAndFinal #HR #CareerIndia",
-      "thumb_ms": 1500
-    },
-    {
-      "id": "w1-jobfinder-15yrs",
-      "when": "2026-11-10T11:00:00+05:30",
-      "title": "Job Finder: 15 years ≠ Sales Officer",
-      "series": "jobfinder",
-      "video": "media/w1-2-jobfinder-15yrs.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "15 years of experience. Job alert: Sales Officer. 😐\n\nJob Finder reads your resume and your years, so 15 years sees senior roles, with the years each job asks for right on the card.\n\nUpload your resume: link in bio.\n\nSend this to a friend whose job alerts don't get it.\n\n#JobSearch #JobFinder #JobSwitch #JobAlerts #CareerIndia",
-      "thumb_ms": 1500
-    },
-    {
-      "id": "pod-ep1-clip1",
-      "when": "2026-11-10T19:00:00+05:30",
-      "title": "Podcast ep 1, clip 1: 12 LPA = ₹1 lakh a month?",
-      "series": "podcast",
-      "video": "media/pod-ep1-clip1.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "12 LPA = ₹1 lakh a month? CTC Chacha thinks so. 🤦\n\nThe Job Offer Detective opens the case file line by line: bonus, PF, gratuity, professional tax, income tax. Watch what's left.\n\nFull episode on our page. X-ray your own offer: link in bio.\n\nSend this to a friend who's about to accept a 12 LPA offer.\n\n#TheJobOfferDetective #CTC #InHandSalary #SalaryIndia #JobSwitch",
-      "thumb_ms": 1000
-    },
-    {
-      "id": "w1-resume-robot",
-      "when": "2026-11-11T11:00:00+05:30",
-      "title": "Resume: a robot rejected you",
-      "series": "resume",
-      "video": "media/w1-3-resume-robot.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "47 applications. 0 replies. A robot may have read your resume first. 🤖\n\nMany companies let ATS software sort resumes before a person sees them. Resume Builder shows your ATS score before and after, fixes the format, lists every change, and never adds skills you don't have. Missing numbers stay as [__] for you to fill in.\n\nTry it: link in bio.\n\nSend this to a friend who's applied 50 times and heard nothing.\n\n#ATSResume #ResumeTips #JobSearch #JobSwitch #ResumeBuilder",
-      "thumb_ms": 1500
-    },
-    {
-      "id": "w1-inhand-8l",
-      "when": "2026-11-11T19:00:00+05:30",
-      "title": "Real In-Hand: ₹8 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/w1-inhand-8l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "₹8 lakh CTC = ₹66,667 a month? Only ₹52,117 reaches your bank. 👀\n\nZero income tax, and still ₹14,550 a month of your CTC never shows up in your account. Bonus once a year (if targets are met), PF and gratuity later, your own PF cut every month.\n\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter",
-      "thumb_ms": 600
-    },
-    {
-      "id": "w1-genie-notice",
-      "when": "2026-11-12T11:00:00+05:30",
-      "title": "Genie wish: Can I negotiate my 90-day notice?",
-      "series": "genie",
-      "video": "media/w1-4-genie-notice.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "90-day notice. New job wants you in 30. Can you negotiate? 🤔\n\nWe asked Genie. Short answer: yes, you can ask. An early release, a notice buyout, or using your leave balance, if your company allows it. And whatever you agree, get it in writing. ✍️\n\nThat's one wish ✨ You get 3 every month, plus 500 checked answers: link in bio.\n\nSend this to a friend stuck in a 90-day notice.\n\n#NoticePeriod #JobSwitch #AskGenie #Resignation #CareerIndia",
-      "thumb_ms": 1500
-    },
-    {
-      "id": "pod-ep1-clip2",
-      "when": "2026-11-12T19:00:00+05:30",
-      "title": "Podcast ep 1, clip 2: your salary is nobody's business",
-      "series": "podcast",
-      "video": "media/pod-ep1-clip2.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "Your salary is nobody's business. Not even CTC Chacha's. 🤐\n\nMany offer letters even ask you to keep your pay confidential. Rule number one from The Job Offer Detective.\n\nFull episode on our page. X-ray your own offer: link in bio.\n\nSend this to a friend whose relatives always ask 'kitna milta hai?'\n\n#TheJobOfferDetective #Salary #OfferLetter #JobSwitch #CareerIndia",
-      "thumb_ms": 1000
-    },
-    {
-      "id": "w1-not-my-level",
-      "when": "2026-11-13T11:00:00+05:30",
-      "title": "Job Finder: Not my level",
-      "series": "jobfinder",
-      "video": "media/w1-5-not-my-level.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "Job too junior for you? One tap. 👆\n\nTap \"Not my level\", then \"Too junior\" or \"Too senior\". The job disappears and stays gone, and every tap helps us match levels better, for everyone.\n\nJob Finder: link in bio.\n\nSend this to a friend who keeps getting junior job alerts.\n\n#JobSearch #JobFinder #JobSwitch #JobAlerts #CareerIndia",
-      "thumb_ms": 1500
-    },
-    {
-      "id": "w1-inhand-15l",
-      "when": "2026-11-13T19:00:00+05:30",
-      "title": "Real In-Hand: ₹15 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/w1-inhand-15l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "₹15 lakh CTC = ₹1.25 lakh a month? ₹91,812 actually reaches your bank. 👀\n\nBonus once a year, PF and gratuity later, ₹6,083 income tax every month. Your CTC is not your salary.\n\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter",
-      "thumb_ms": 600
-    },
-    {
-      "id": "w1-slideshow-years",
-      "when": "2026-11-14T11:00:00+05:30",
-      "title": "Slideshow: How many years does each job really need?",
-      "series": "slideshow",
-      "video": "media/w1-slideshow-years.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "How many years does each job really need? 🪜 Save this for your next switch 📌\n\nTypical years in Indian banking and sales:\nSales Officer 0–2\nRelationship Manager 2–6\nSenior RM 5–10\nArea Sales Manager 5–10\nBranch Manager 7–14\nCluster Head 12–20\nRegional Head 15–25\n\nTypical, not a rule: it varies by company, and the years in the job ad always win. Job Finder shows them on every job card: link in bio.\n\nSend this to a friend chasing the wrong level.\n\n#CareerGrowth #JobSwitch #SalesJobs #CareerIndia #Promotion",
-      "thumb_ms": 1500
-    },
-    {
-      "id": "pod-ep1-clip3",
-      "when": "2026-11-14T19:00:00+05:30",
-      "title": "Podcast ep 1, clip 3: is your bonus really your salary?",
-      "series": "podcast",
-      "video": "media/pod-ep1-clip3.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "\"Bonus! Even better!\" Not so fast, Chacha. 😅\n\nA bonus is paid once a year, and only if targets are met. It's in your CTC, not in your monthly salary.\n\nFull episode on our page. X-ray your own offer: link in bio.\n\nSend this to a friend who counted the bonus as salary.\n\n#TheJobOfferDetective #Bonus #CTC #InHandSalary #SalaryIndia",
-      "thumb_ms": 1500
-    },
-    {
-      "id": "w1-chai-teaser",
-      "when": "2026-11-15T11:00:00+05:30",
-      "title": "Chai Break: New Guess the CEO tomorrow",
-      "series": "chai",
-      "video": "media/w1-chai-teaser.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "Sunday chai ☕ A new Guess the CEO drops tomorrow.\n\n5 quick business questions: who runs it, who started it, who owns it. Can you beat 5/5? 🏆 It's in Chai Break on Job Shift Careers: link in bio.\n\nTag the friend who thinks they know every CEO.\n\n#GuessTheCEO #BusinessQuiz #ChaiBreak #SundayChai",
-      "thumb_ms": 2600
-    },
-    {
-      "id": "w1-case-wrong-level",
-      "when": "2026-11-15T19:00:00+05:30",
-      "title": "The Job Offer Detective: The Case of the Wrong-Level Job",
-      "series": "detective",
-      "video": "media/w1-case-wrong-level-job.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "caption": "🕵️ The Case of the Wrong-Level Job\n\n12 years as a Relationship Manager. A shiny new offer: Head of Client Experience. Sounds big. But the job ad asked for 2–4 years. A fancy title, a junior job.\n\nThe clue is always in the years. Job Finder shows them on every job card, so you see the level before you apply: link in bio.\n(A made-up case. The trap is real.)\n\nSend this to a friend who's about to take a fancy title.\n\n#TheJobOfferDetective #JobOffer #JobSwitch #CareerIndia #JobTitle",
-      "thumb_ms": 2600
-    },
-    {
-      "id": "w2-guess-ceo",
-      "when": "2026-11-16T13:00:00+05:30",
-      "title": "Guess the CEO: week 2",
-      "series": "chai",
-      "video": "media/w2-guess-ceo.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 2600,
-      "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play!\n\nMicrosoft, Zerodha, Tanishq, Reliance, Royal Enfield. How many did you get? Comment your score 👇\n\nThe full quiz is in Chai Break on Job Shift Careers every Monday: link in bio.\n\nSend this to the friend who knows every CEO.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #ChaiBreak #MondayQuiz"
-    },
-    {
-      "id": "w2-inhand-40l",
-      "when": "2026-11-16T20:00:00+05:30",
-      "title": "Real In-Hand: ₹40 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/w2-inhand-40l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 600,
-      "caption": "₹40 lakh CTC = ₹3.33 lakh a month? ₹2,09,019 actually reaches your bank. 👀\n\nBonus once a year (if paid), PF and gratuity later, and ₹52,368 of income tax every month. At ₹40 lakh, only about 63% of your monthly CTC lands in your account.\n\nX-ray your own offer before you sign: link in bio.\n\nSend this to a friend negotiating a big offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
-    },
-    {
-      "id": "w2-kyr-fnf",
-      "when": "2026-11-17T13:00:00+05:30",
-      "title": "Know Your Rights: full and final",
-      "series": "know-your-rights",
-      "video": "media/w2-kyr-fnf.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1500,
-      "caption": "HR: \"Full and final? 2–3 months.\" 🙂 Not so fast.\n\nUnder India's new wage code, wages due when you leave must be paid within 2 working days of your last day. Gratuity has its own 30-day limit. Ask HR for the date, in writing.\n\nGeneral information, not legal advice. Your case may differ.\n\nAsk Genie anything about resigning: link in bio.\n\nSend this to a friend who's serving notice.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #FullAndFinal #Resignation #NoticePeriod #HR"
-    },
-    {
-      "id": "pod-ep1-clip4",
-      "when": "2026-11-17T20:00:00+05:30",
-      "title": "Podcast ep 1, clip 4: PF + gratuity are in your CTC, not your bank",
-      "series": "podcast",
-      "video": "media/pod-ep1-clip4.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1200,
-      "caption": "PF and gratuity are part of your CTC. But they don't reach your bank every month. 🏦\n\nFrom episode 1 of The Job Offer Detective Podcast: what CTC Chacha didn't know.\n\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend who thinks CTC = salary.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #PF #Gratuity #CTC #InHandSalary"
-    },
-    {
-      "id": "w2-tailor",
-      "when": "2026-11-18T13:00:00+05:30",
-      "title": "Tailor your resume in one tap",
-      "series": "resume",
-      "video": "media/w2-tailor.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1500,
-      "caption": "Same resume. 50 jobs. Zero replies. 📭\n\nEvery job looks for different words. In Job Finder, open a job and tap \"Tailor my resume for this job\": see your keyword match before and after, then tick only the skills you really have. Your real job title stays and nothing fake gets added. Done by our own code, no AI.\n\nTry it: link in bio.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#ResumeTips #JobSearch #ATS #JobSwitch #CareerIndia"
-    },
-    {
-      "id": "w2-inhand-20l",
-      "when": "2026-11-18T20:00:00+05:30",
-      "title": "Real In-Hand: ₹20 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/w2-inhand-20l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 600,
-      "caption": "₹20 lakh CTC = ₹1.67 lakh a month? ₹1,18,360 actually reaches your bank. 👀\n\nBonus once a year (if paid), PF and gratuity later, ₹12,233 income tax every month. Your CTC is not your salary.\n\nX-ray your own offer before you sign: link in bio.\n\nSend this to a friend with a ₹20 lakh offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
-    },
-    {
-      "id": "pod-ep2-clip1",
-      "when": "2026-11-19T13:00:00+05:30",
-      "title": "Podcast ep 2, clip 1: 500 applications, 0 interviews",
-      "series": "podcast",
-      "video": "media/pod-ep2-clip1.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1000,
-      "caption": "500 applications. 0 interviews. Even pilot. ✈️😅\n\nMeet Apply-All Ankit, tonight's guest on The Job Offer Detective Podcast. Full episode tonight at 8.\n\nApply-All Ankit is a made-up character.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #Freshers #JobSwitch"
-    },
-    {
-      "id": "pod-ep2",
-      "when": "2026-11-19T20:00:00+05:30",
-      "title": "Podcast ep 2: Apply-All Ankit and the 500 Applications",
-      "series": "podcast",
-      "video": "media/pod-ep2-full.mp4",
-      "platforms": [
-        "ig"
-      ],
-      "thumb_ms": 1200,
-      "caption": "🎙️ The Job Offer Detective Podcast, episode 2: Apply-All Ankit and the 500 Applications\n\n500 applications. Zero interviews. The Detective opens the case file: the level, one resume for every job, and three wasted Genie wishes.\n\nApply to 20 right jobs, not 500 wrong ones.\n\nYour host, The Job Offer Detective, is a real person: the creator of Job Shift Careers. Apply-All Ankit is a made-up guest.\nFind jobs at your level: link in bio.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #ResumeTips #JobSwitch"
-    },
-    {
-      "id": "w2-freshers",
-      "when": "2026-11-20T13:00:00+05:30",
-      "title": "Job Finder for freshers",
-      "series": "jobfinder",
-      "video": "media/w2-freshers.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1500,
-      "caption": "Fresher? Your internship isn't the job you want. 🎓\n\nWrite the role you want on your resume, like \"seeking a role as Sales Officer\". Job Finder reads it and shows entry-level jobs in that field, not internships from everywhere.\n\nTry it: link in bio.\n\nSend this to a fresher friend.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Freshers #FresherJobs #JobSearch #Campus #CareerIndia"
-    },
-    {
-      "id": "w2-kyr-clawback",
-      "when": "2026-11-20T20:00:00+05:30",
-      "title": "Know Your Rights: joining bonus clawback",
-      "series": "know-your-rights",
-      "video": "media/w2-kyr-clawback.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1200,
-      "caption": "₹1 lakh joining bonus. 6 months later, you leave. Do you pay it back? 😰\n\nWe asked Genie. Often, yes: leave within 12 months and you may owe all of it, or part of it. Read that clause before you sign. Not in writing? Ask HR to write it down.\n\nThis is one of Genie's 500 ready answers: no wish used. Ask Genie: link in bio.\n\nGeneral information, not legal advice.\n\nSend this to a friend with a new offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #JoiningBonus #OfferLetter #JobSwitch #HR"
-    },
-    {
-      "id": "w2-inhand-30l",
-      "when": "2026-11-21T13:00:00+05:30",
-      "title": "Real In-Hand: ₹30 lakh CTC",
-      "series": "real-in-hand",
-      "video": "media/w2-inhand-30l.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 600,
-      "caption": "₹30 lakh CTC = ₹2.5 lakh a month? ₹1,65,273 actually reaches your bank. 👀\n\nBonus once a year (if paid), PF and gratuity later, ₹30,717 income tax every month. About 66% of your monthly CTC lands in your account.\n\nX-ray your own offer before you sign: link in bio.\n\nSend this to a friend weighing a ₹30 lakh offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
-    },
-    {
-      "id": "pod-ep2-clip2",
-      "when": "2026-11-21T20:00:00+05:30",
-      "title": "Podcast ep 2, clip 2: 1 year experience, the job asked for 10",
-      "series": "podcast",
-      "video": "media/pod-ep2-clip2.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1000,
-      "caption": "1 year of experience. The job asked for 10. \"But sir, I'm a fast learner!\" 😅\n\nClue number one from The Job Offer Detective: check the years a job asks for before you apply. Job Finder shows them on every job card.\n\nFull episode on our page. Find jobs at your level: link in bio.\n\nSend this to a friend applying above their level.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #JobSwitch #CareerIndia"
-    },
-    {
-      "id": "w2-roast",
-      "when": "2026-11-22T13:00:00+05:30",
-      "title": "Resume Roast #1",
-      "series": "resume-roast",
-      "video": "media/w2-roast.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1200,
-      "caption": "Resume Roast #1 🔥\n\n\"Hard-working team player.\" \"MS Office expert.\" \"Handled sales.\" Everyone writes them. Nobody believes them.\n\nThe fix: one line, one real number. Resume Builder marks where a number would help, and never makes one up.\n\nDrop your most clichéd resume line in the comments 👇 We might roast it next.\n\nSend this to a friend whose resume says \"team player\".\n\nFollow for a new Detective case every Sunday 🕵️\n\n#ResumeRoast #ResumeTips #JobSearch #CareerIndia #Freshers"
-    },
-    {
-      "id": "w2-case-ghost-skill",
-      "when": "2026-11-22T20:00:00+05:30",
-      "title": "The Job Offer Detective: The Ghost Skill",
-      "series": "detective",
-      "video": "media/w2-case-ghost-skill.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1500,
-      "caption": "🕵️ The Case of the Ghost Skill\n\nA great interview. A shiny skill on the resume: Advanced Excel. Then came the test: make a pivot table. Silence. 👻\n\nThe clue: every skill on your resume is a question in your interview. List only what you can show. Resume Builder never adds a skill you don't have.\n\nA made-up case. Build an honest resume: link in bio.\n\nSend this to a friend before their next interview.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #ResumeTips #Interview #JobSearch #CareerIndia"
-    },
-    {
-      "id": "w3-guess-ceo",
-      "when": "2026-11-23T11:00:00+05:30",
-      "title": "Guess the CEO #3",
-      "series": "chai",
-      "video": "media/w3-guess-ceo.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 2500,
-      "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play!\n\nHUL, HCL, Amul, Razorpay, LinkedIn. How many did you get? Comment your score 👇\n\nPlay this week's quiz in Chai Break: link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #IndianBusiness #Quiz #Careers"
-    },
-    {
-      "id": "pod-ep2-clip3",
-      "when": "2026-11-23T18:00:00+05:30",
-      "title": "Podcast ep 2, clip 3: the three wishes",
-      "series": "podcast",
-      "video": "media/pod-ep2-clip3.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1000,
-      "caption": "He used all 3 wishes on this 😭\n\nApply-All Ankit's Genie wishes: 'make HR call me', 'make HR call me today', and… From episode 2 of The Job Offer Detective Podcast.\n\nApply-All Ankit is a made-up character.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #Freshers #AskGenie"
-    },
-    {
-      "id": "w3-kyr-buyout",
-      "when": "2026-11-24T11:00:00+05:30",
-      "title": "Know Your Rights: notice period buyout",
-      "series": "know-your-rights",
-      "video": "media/w3-kyr-buyout.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1500,
-      "caption": "New job wants you in 30 days. Your notice is 90. 😬\n\nDon't just stop going: your company can hold your relieving letter, and most new employers ask for one. 3 ways out: an early release (bring a handover plan), a buyout (days you don't serve × daily pay; check if your letter uses basic or gross), or ask your new company to pay the buyout, in the offer letter.\n\nGeneral information, not legal advice. Your case may differ.\n\nAsk Genie anything about resigning: link in bio.\n\nSend this to a friend who's stuck on notice.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #NoticePeriod #Resignation #JobSwitch #HR"
-    },
-    {
-      "id": "w3-inhand-31",
-      "when": "2026-11-24T18:00:00+05:30",
-      "title": "Real In-Hand: the 31% hike",
-      "series": "real-in-hand",
-      "video": "media/w3-inhand-31.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 900,
-      "caption": "Half the professionals in a new survey want a 31% hike to switch jobs. Is 31% more CTC 31% more in your bank? 👀\n\n₹12 lakh → ₹15.72 lakh CTC. Every month in your bank: ₹77,832 → ₹99,416. That's 27.7% more, not 31%. For 31% more in hand, you'd ask about ₹16.8 lakh.\n\nWorked out with our app's own Offer X-Ray maths (basic 50%, variable 10%, PF and gratuity in CTC, new tax regime, Maharashtra). Your offer will differ.\n\nFind your number in What CTC to ask: link in bio.\n\nSend this to a friend about to negotiate.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Salary #InHandSalary #CTC #SalaryHike #JobSwitch"
-    },
-    {
-      "id": "w3-ats",
-      "when": "2026-11-25T11:00:00+05:30",
-      "title": "Why 2-column resumes get misread",
-      "series": "resume",
-      "video": "media/w3-ats.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1200,
-      "caption": "Your resume looks beautiful. Hiring software may not think so. 😬\n\nMany companies run applications through hiring software called an ATS (applicant tracking system), such as Workday, SAP SuccessFactors or Oracle Taleo. Columns, icons, skill bars and text boxes often break how it reads a resume.\n\nThe fix: one column, plain headings (Experience, Skills, Education), no tables, photos or text inside pictures. Save as PDF or Word.\n\nJob Shift Careers isn't linked to or endorsed by these companies.\n\nResume Builder has 10 ATS-friendly templates: link in bio.\n\nSend this to a friend with a fancy resume.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ATS #ResumeTips #JobSearch #Freshers"
-    },
-    {
-      "id": "pod-ep2-clip4",
-      "when": "2026-11-25T18:00:00+05:30",
-      "title": "Podcast ep 2, clip 4: 20 right jobs",
-      "series": "podcast",
-      "video": "media/pod-ep2-clip4.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1000,
-      "caption": "Apply to 20 right jobs, not 500 wrong ones. 🎯\n\nThe Detective's verdict for Apply-All Ankit: check the years a job asks for, tailor your resume for each one, and stop applying everywhere. From episode 2 of The Job Offer Detective Podcast.\n\nApply-All Ankit is a made-up character.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #ResumeTips #JobSwitch"
-    },
-    {
-      "id": "pod-ep3",
-      "when": "2026-11-26T11:00:00+05:30",
-      "title": "Podcast ep 3: Variable Vandana and the Bonus That Never Came",
-      "series": "podcast",
-      "video": "media/pod-ep3-full.mp4",
-      "platforms": [
-        "ig"
-      ],
-      "thumb_ms": 1200,
-      "caption": "🎙️ The Job Offer Detective Podcast, episode 3: Variable Vandana and the Bonus That Never Came\n\n₹15 lakh offer. ₹86,000 in the bank. And a bonus that never came. Three clues before you sign anything that says 'up to'.\n\nYour host, The Job Offer Detective, is a real person: the creator of Job Shift Careers. Variable Vandana is a made-up character.\n\nSend this to a friend whose offer says 'up to'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #Salary #JobOffer"
-    },
-    {
-      "id": "w3-want-next",
-      "when": "2026-11-26T18:00:00+05:30",
-      "title": "Job Finder: tell it the job you want next",
-      "series": "jobfinder",
-      "video": "media/w3-want-next.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1200,
-      "caption": "Want out of your current role? Job Finder needs to know. 🚪\n\nJob Finder reads your resume, so at first it shows jobs like the one you have. Tap 'Not right? Edit your details', type the job you want next, and your matches follow it. Your resume stays the same and nothing fake gets added.\n\nTry it: link in bio.\n\nSend this to a friend who wants a change.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#CareerSwitch #JobSearch #CareerChange #Jobs #JobFinder"
-    },
-    {
-      "id": "pod-ep3-clip1",
-      "when": "2026-11-27T11:00:00+05:30",
-      "title": "Podcast ep 3, clip 1: ₹15 lakh offer, ₹86,000 in the bank",
-      "series": "podcast",
-      "video": "media/pod-ep3-clip1.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1000,
-      "caption": "₹15 lakh offer. ₹86,000 in the bank. 😳\n\nMeet Variable Vandana, the guest on episode 3 of The Job Offer Detective Podcast. She booked the scooter the same day. The full episode is on our profile.\n\nVariable Vandana is a made-up character.\n\nSend this to a friend whose offer says 'up to'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #Salary #JobOffer"
-    },
-    {
-      "id": "w3-kyr-relieving",
-      "when": "2026-11-27T18:00:00+05:30",
-      "title": "Know Your Rights: no relieving letter?",
-      "series": "know-your-rights",
-      "video": "media/w3-kyr-relieving.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1500,
-      "caption": "Last day done. But no relieving letter, and your new company wants it on day one. 😰\n\nFirst find out why: usually a pending handover, a notice shortfall or a company laptop. Sort that out and follow up with HR in writing; still stuck, escalate to the HR head. Tell your new company early: many accept your resignation acceptance email, payslips and full and final statement meanwhile.\n\nGeneral information, not legal advice. Your case may differ.\n\nAsk Genie anything about resigning: link in bio.\n\nSend this to a friend who's changing jobs.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #RelievingLetter #Resignation #JobSwitch #HR"
-    },
-    {
-      "id": "w3-founding",
-      "when": "2026-11-28T11:00:00+05:30",
-      "title": "Founding spots left",
-      "series": "announce",
-      "video": "media/w3-founding.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 2000,
-      "caption": "The first 100 members of Job Shift Careers get their first year free. Some of those spots are already taken; the live count is on our home page. 🎟️\n\nAfter that, a one-year pass is ₹399, with no auto-renew. Offer X-Ray, Resume Builder, Job Finder and Genie, in one place.\n\nI built it, and I'd love you to be one of the first 100. Link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobShiftCareers #FoundingMember #JobSearch #Careers #JobSwitch"
-    },
-    {
-      "id": "pod-ep3-clip2",
-      "when": "2026-11-28T18:00:00+05:30",
-      "title": "Podcast ep 3, clip 2: 'up to'",
-      "series": "podcast",
-      "video": "media/pod-ep3-clip2.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1000,
-      "caption": "'Up to ₹3 lakh bonus.' Read it again. 🧐\n\nUp to means the most you can get, not what you will get. Variable depends on your targets and the company's results, and it's usually paid once a year or once a quarter. From episode 3 of The Job Offer Detective Podcast.\n\nVariable Vandana is a made-up character.\n\nSend this to a friend whose offer says 'up to'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #Salary #JobOffer"
-    },
-    {
-      "id": "w3-roast2",
-      "when": "2026-11-29T11:00:00+05:30",
-      "title": "Resume Roast #2",
-      "series": "resume-roast",
-      "video": "media/w3-roast2.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1200,
-      "caption": "Resume Roast #2 🔥\n\n'Objective: a challenging position in a reputed organisation.' 'Responsible for sales.' 'References available on request.' Everyone writes them. Nobody reads them.\n\nThe fix: swap the objective for a 2-line summary of what you've done, start every point with an action word and a number, and drop the references line. Resume Builder writes the summary from your own lines and marks [add number] where one would help. It never makes one up. Link in bio.\n\nSend this to a friend whose resume still says 'Objective'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#ResumeRoast #Resume #ResumeTips #JobSearch #Freshers"
-    },
-    {
-      "id": "w3-case-4999",
-      "when": "2026-11-29T18:00:00+05:30",
-      "title": "The Job Offer Detective: Case #3, The ₹4,999 Offer Letter",
-      "series": "detective",
-      "video": "media/w3-case-4999.mp4",
-      "platforms": [
-        "ig",
-        "fb"
-      ],
-      "thumb_ms": 1500,
-      "caption": "🕵️ Case #3: The ₹4,999 Offer Letter\n\nA dream offer, no interview, work from home. Just pay ₹4,999 for your laptop and training. 🚩\n\nThe clue: real employers never charge you to hire you. Not for training, a laptop or a 'security deposit'. Don't pay, don't share OTPs, report it.\n\nSend this to a friend who's job hunting.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #JobScam #FakeJobOffer #JobSearch #Freshers"
-    }
-  ]
+ "note": "One entry per reel. when = India time. video = a file in media/. platforms: ig (Instagram) and/or fb (Facebook Page). ig_collaborators = Instagram usernames invited as collaborators (max 3). Claude adds the week's reels here every Saturday after Imran approves them. Set \"paused\": true to hold one back.",
+ "posts": [
+  {
+   "id": "test-001",
+   "when": "2026-12-31T23:00:00+05:30",
+   "title": "Test reel (never published: only used by the 'check' test)",
+   "series": "test",
+   "test": true,
+   "video": "media/test-001.mp4",
+   "platforms": [
+    "ig"
+   ],
+   "ig_collaborators": [
+    "i.m.imran"
+   ],
+   "caption": "Test only. Not for publishing.",
+   "paused": false
+  },
+  {
+   "id": "inhand-12l",
+   "when": "2026-11-03T19:00:00+05:30",
+   "title": "Real In-Hand: ₹12 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/reel-inhand-12l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "₹12 lakh CTC. Zero income tax. So why only ₹78,268 a month? 👀\n\nThe bonus comes once a year (if targets are met), employer PF and gratuity come later, and your own PF is cut every month.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
+  },
+  {
+   "id": "inhand-18l",
+   "when": "2026-11-04T19:00:00+05:30",
+   "title": "Real In-Hand: ₹18 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/reel-inhand-18l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "₹18 lakh CTC = ₹1.5 lakh a month? Only ₹1,08,159 actually reaches your bank. 👀\n\nBonus once a year, PF and gratuity later, ₹9,347 tax every month. Your CTC is not your salary.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
+  },
+  {
+   "id": "inhand-6l",
+   "when": "2026-11-05T19:00:00+05:30",
+   "title": "Real In-Hand: ₹6 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/reel-inhand-6l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "₹6 lakh CTC = ₹50,000 a month? Not quite: ₹39,038 reaches your bank. 👀\n\nNo income tax at all, and still ₹11,000 a month of your CTC never shows up in your account. Here's where it goes.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
+  },
+  {
+   "id": "inhand-25l",
+   "when": "2026-11-06T19:00:00+05:30",
+   "title": "Real In-Hand: ₹25 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/reel-inhand-25l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "₹25 lakh CTC. ₹2,08,333 a month on paper. ₹1,42,847 in your bank. 👀\n\nThat's 69% of the headline. Before you accept an offer, know your real number.\n\nX-ray your own offer in 30 seconds: link in bio.\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
+  },
+  {
+   "id": "pod-ep1",
+   "when": "2026-11-09T11:00:00+05:30",
+   "title": "Podcast ep 1: CTC Chacha and the One-Lakh Lie",
+   "series": "podcast",
+   "video": "media/pod-ep1-full.mp4",
+   "platforms": [
+    "ig"
+   ],
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 1: CTC Chacha and the One-Lakh Lie\n\nCTC Chacha has told the whole building that his bhatija Bunty earns ₹1 lakh a month. The offer says ₹12 LPA. The Detective opens the case file: how much actually reaches Bunty's bank?\n\nYour host, The Job Offer Detective, is a real person: the creator of Job Shift Careers. CTC Chacha is a made-up guest.\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend whose family announces everyone's salary 😄\n\n#TheJobOfferDetective #Podcast #CTC #InHandSalary #SalaryIndia",
+   "thumb_ms": 2500
+  },
+  {
+   "id": "w1-genie-hero",
+   "when": "2026-11-09T19:00:00+05:30",
+   "title": "Genie's 3 wishes: hero",
+   "series": "genie",
+   "video": "media/w1-1-genie-hero.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "Your boss won't answer it. HR won't answer it. Genie will. 🪔\n\nAsk Genie has 500 answers we've already checked: offers, notice periods, tax, resigning and more. Not in there? Make a wish ✨ and Genie answers your work question with AI. 3 wishes every month.\n\nFirst 100 members get their first year free: link in bio.\n\nSend this to a friend whose HR never replies.\n\n#AskGenie #JobSwitch #FullAndFinal #HR #CareerIndia",
+   "thumb_ms": 1500
+  },
+  {
+   "id": "w1-jobfinder-15yrs",
+   "when": "2026-11-10T11:00:00+05:30",
+   "title": "Job Finder: 15 years ≠ Sales Officer",
+   "series": "jobfinder",
+   "video": "media/w1-2-jobfinder-15yrs.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "15 years of experience. Job alert: Sales Officer. 😐\n\nJob Finder reads your resume and your years, so 15 years sees senior roles, with the years each job asks for right on the card.\n\nUpload your resume: link in bio.\n\nSend this to a friend whose job alerts don't get it.\n\n#JobSearch #JobFinder #JobSwitch #JobAlerts #CareerIndia",
+   "thumb_ms": 1500
+  },
+  {
+   "id": "pod-ep1-clip1",
+   "when": "2026-11-10T19:00:00+05:30",
+   "title": "Podcast ep 1, clip 1: 12 LPA = ₹1 lakh a month?",
+   "series": "podcast",
+   "video": "media/pod-ep1-clip1.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "12 LPA = ₹1 lakh a month? CTC Chacha thinks so. 🤦\n\nThe Job Offer Detective opens the case file line by line: bonus, PF, gratuity, professional tax, income tax. Watch what's left.\n\nFull episode on our page. X-ray your own offer: link in bio.\n\nSend this to a friend who's about to accept a 12 LPA offer.\n\n#TheJobOfferDetective #CTC #InHandSalary #SalaryIndia #JobSwitch",
+   "thumb_ms": 1000
+  },
+  {
+   "id": "w1-resume-robot",
+   "when": "2026-11-11T11:00:00+05:30",
+   "title": "Resume: a robot rejected you",
+   "series": "resume",
+   "video": "media/w1-3-resume-robot.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "47 applications. 0 replies. A robot may have read your resume first. 🤖\n\nMany companies let ATS software sort resumes before a person sees them. Resume Builder shows your ATS score before and after, fixes the format, lists every change, and never adds skills you don't have. Missing numbers stay as [__] for you to fill in.\n\nTry it: link in bio.\n\nSend this to a friend who's applied 50 times and heard nothing.\n\n#ATSResume #ResumeTips #JobSearch #JobSwitch #ResumeBuilder",
+   "thumb_ms": 1500
+  },
+  {
+   "id": "w1-inhand-8l",
+   "when": "2026-11-11T19:00:00+05:30",
+   "title": "Real In-Hand: ₹8 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/w1-inhand-8l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "₹8 lakh CTC = ₹66,667 a month? Only ₹52,117 reaches your bank. 👀\n\nZero income tax, and still ₹14,550 a month of your CTC never shows up in your account. Bonus once a year (if targets are met), PF and gratuity later, your own PF cut every month.\n\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter",
+   "thumb_ms": 600
+  },
+  {
+   "id": "w1-genie-notice",
+   "when": "2026-11-12T11:00:00+05:30",
+   "title": "Genie wish: Can I negotiate my 90-day notice?",
+   "series": "genie",
+   "video": "media/w1-4-genie-notice.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "90-day notice. New job wants you in 30. Can you negotiate? 🤔\n\nWe asked Genie. Short answer: yes, you can ask. An early release, a notice buyout, or using your leave balance, if your company allows it. And whatever you agree, get it in writing. ✍️\n\nThat's one wish ✨ You get 3 every month, plus 500 checked answers: link in bio.\n\nSend this to a friend stuck in a 90-day notice.\n\n#NoticePeriod #JobSwitch #AskGenie #Resignation #CareerIndia",
+   "thumb_ms": 1500
+  },
+  {
+   "id": "pod-ep1-clip2",
+   "when": "2026-11-12T19:00:00+05:30",
+   "title": "Podcast ep 1, clip 2: your salary is nobody's business",
+   "series": "podcast",
+   "video": "media/pod-ep1-clip2.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "Your salary is nobody's business. Not even CTC Chacha's. 🤐\n\nMany offer letters even ask you to keep your pay confidential. Rule number one from The Job Offer Detective.\n\nFull episode on our page. X-ray your own offer: link in bio.\n\nSend this to a friend whose relatives always ask 'kitna milta hai?'\n\n#TheJobOfferDetective #Salary #OfferLetter #JobSwitch #CareerIndia",
+   "thumb_ms": 1000
+  },
+  {
+   "id": "w1-not-my-level",
+   "when": "2026-11-13T11:00:00+05:30",
+   "title": "Job Finder: Not my level",
+   "series": "jobfinder",
+   "video": "media/w1-5-not-my-level.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "Job too junior for you? One tap. 👆\n\nTap \"Not my level\", then \"Too junior\" or \"Too senior\". The job disappears and stays gone, and every tap helps us match levels better, for everyone.\n\nJob Finder: link in bio.\n\nSend this to a friend who keeps getting junior job alerts.\n\n#JobSearch #JobFinder #JobSwitch #JobAlerts #CareerIndia",
+   "thumb_ms": 1500
+  },
+  {
+   "id": "w1-inhand-15l",
+   "when": "2026-11-13T19:00:00+05:30",
+   "title": "Real In-Hand: ₹15 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/w1-inhand-15l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "₹15 lakh CTC = ₹1.25 lakh a month? ₹91,812 actually reaches your bank. 👀\n\nBonus once a year, PF and gratuity later, ₹6,083 income tax every month. Your CTC is not your salary.\n\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend who's about to accept an offer.\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter",
+   "thumb_ms": 600
+  },
+  {
+   "id": "w1-slideshow-years",
+   "when": "2026-11-14T11:00:00+05:30",
+   "title": "Slideshow: How many years does each job really need?",
+   "series": "slideshow",
+   "video": "media/w1-slideshow-years.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "How many years does each job really need? 🪜 Save this for your next switch 📌\n\nTypical years in Indian banking and sales:\nSales Officer 0–2\nRelationship Manager 2–6\nSenior RM 5–10\nArea Sales Manager 5–10\nBranch Manager 7–14\nCluster Head 12–20\nRegional Head 15–25\n\nTypical, not a rule: it varies by company, and the years in the job ad always win. Job Finder shows them on every job card: link in bio.\n\nSend this to a friend chasing the wrong level.\n\n#CareerGrowth #JobSwitch #SalesJobs #CareerIndia #Promotion",
+   "thumb_ms": 1500
+  },
+  {
+   "id": "pod-ep1-clip3",
+   "when": "2026-11-14T19:00:00+05:30",
+   "title": "Podcast ep 1, clip 3: is your bonus really your salary?",
+   "series": "podcast",
+   "video": "media/pod-ep1-clip3.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "\"Bonus! Even better!\" Not so fast, Chacha. 😅\n\nA bonus is paid once a year, and only if targets are met. It's in your CTC, not in your monthly salary.\n\nFull episode on our page. X-ray your own offer: link in bio.\n\nSend this to a friend who counted the bonus as salary.\n\n#TheJobOfferDetective #Bonus #CTC #InHandSalary #SalaryIndia",
+   "thumb_ms": 1500
+  },
+  {
+   "id": "w1-chai-teaser",
+   "when": "2026-11-15T11:00:00+05:30",
+   "title": "Chai Break: New Guess the CEO tomorrow",
+   "series": "chai",
+   "video": "media/w1-chai-teaser.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "Sunday chai ☕ A new Guess the CEO drops tomorrow.\n\n5 quick business questions: who runs it, who started it, who owns it. Can you beat 5/5? 🏆 It's in Chai Break on Job Shift Careers: link in bio.\n\nTag the friend who thinks they know every CEO.\n\n#GuessTheCEO #BusinessQuiz #ChaiBreak #SundayChai",
+   "thumb_ms": 2600
+  },
+  {
+   "id": "w1-case-wrong-level",
+   "when": "2026-11-15T19:00:00+05:30",
+   "title": "The Job Offer Detective: The Case of the Wrong-Level Job",
+   "series": "detective",
+   "video": "media/w1-case-wrong-level-job.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "caption": "🕵️ The Case of the Wrong-Level Job\n\n12 years as a Relationship Manager. A shiny new offer: Head of Client Experience. Sounds big. But the job ad asked for 2–4 years. A fancy title, a junior job.\n\nThe clue is always in the years. Job Finder shows them on every job card, so you see the level before you apply: link in bio.\n(A made-up case. The trap is real.)\n\nSend this to a friend who's about to take a fancy title.\n\n#TheJobOfferDetective #JobOffer #JobSwitch #CareerIndia #JobTitle",
+   "thumb_ms": 2600
+  },
+  {
+   "id": "w2-guess-ceo",
+   "when": "2026-11-16T13:00:00+05:30",
+   "title": "Guess the CEO: week 2",
+   "series": "chai",
+   "video": "media/w2-guess-ceo.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 2600,
+   "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play!\n\nMicrosoft, Zerodha, Tanishq, Reliance, Royal Enfield. How many did you get? Comment your score 👇\n\nThe full quiz is in Chai Break on Job Shift Careers every Monday: link in bio.\n\nSend this to the friend who knows every CEO.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #ChaiBreak #MondayQuiz"
+  },
+  {
+   "id": "w2-inhand-40l",
+   "when": "2026-11-16T20:00:00+05:30",
+   "title": "Real In-Hand: ₹40 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/w2-inhand-40l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 600,
+   "caption": "₹40 lakh CTC = ₹3.33 lakh a month? ₹2,09,019 actually reaches your bank. 👀\n\nBonus once a year (if paid), PF and gratuity later, and ₹52,368 of income tax every month. At ₹40 lakh, only about 63% of your monthly CTC lands in your account.\n\nX-ray your own offer before you sign: link in bio.\n\nSend this to a friend negotiating a big offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
+  },
+  {
+   "id": "w2-kyr-fnf",
+   "when": "2026-11-17T13:00:00+05:30",
+   "title": "Know Your Rights: full and final",
+   "series": "know-your-rights",
+   "video": "media/w2-kyr-fnf.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "HR: \"Full and final? 2–3 months.\" 🙂 Not so fast.\n\nUnder India's new wage code, wages due when you leave must be paid within 2 working days of your last day. Gratuity has its own 30-day limit. Ask HR for the date, in writing.\n\nGeneral information, not legal advice. Your case may differ.\n\nAsk Genie anything about resigning: link in bio.\n\nSend this to a friend who's serving notice.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #FullAndFinal #Resignation #NoticePeriod #HR"
+  },
+  {
+   "id": "pod-ep1-clip4",
+   "when": "2026-11-17T20:00:00+05:30",
+   "title": "Podcast ep 1, clip 4: PF + gratuity are in your CTC, not your bank",
+   "series": "podcast",
+   "video": "media/pod-ep1-clip4.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "PF and gratuity are part of your CTC. But they don't reach your bank every month. 🏦\n\nFrom episode 1 of The Job Offer Detective Podcast: what CTC Chacha didn't know.\n\nX-ray your own offer in 30 seconds: link in bio.\n\nSend this to a friend who thinks CTC = salary.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #PF #Gratuity #CTC #InHandSalary"
+  },
+  {
+   "id": "w2-tailor",
+   "when": "2026-11-18T13:00:00+05:30",
+   "title": "Tailor your resume in one tap",
+   "series": "resume",
+   "video": "media/w2-tailor.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Same resume. 50 jobs. Zero replies. 📭\n\nEvery job looks for different words. In Job Finder, open a job and tap \"Tailor my resume for this job\": see your keyword match before and after, then tick only the skills you really have. Your real job title stays and nothing fake gets added. Done by our own code, no AI.\n\nTry it: link in bio.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#ResumeTips #JobSearch #ATS #JobSwitch #CareerIndia"
+  },
+  {
+   "id": "w2-inhand-20l",
+   "when": "2026-11-18T20:00:00+05:30",
+   "title": "Real In-Hand: ₹20 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/w2-inhand-20l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 600,
+   "caption": "₹20 lakh CTC = ₹1.67 lakh a month? ₹1,18,360 actually reaches your bank. 👀\n\nBonus once a year (if paid), PF and gratuity later, ₹12,233 income tax every month. Your CTC is not your salary.\n\nX-ray your own offer before you sign: link in bio.\n\nSend this to a friend with a ₹20 lakh offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
+  },
+  {
+   "id": "pod-ep2-clip1",
+   "when": "2026-11-19T13:00:00+05:30",
+   "title": "Podcast ep 2, clip 1: 500 applications, 0 interviews",
+   "series": "podcast",
+   "video": "media/pod-ep2-clip1.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "500 applications. 0 interviews. Even pilot. ✈️😅\n\nMeet Apply-All Ankit, tonight's guest on The Job Offer Detective Podcast. Full episode tonight at 8.\n\nApply-All Ankit is a made-up character.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #Freshers #JobSwitch"
+  },
+  {
+   "id": "pod-ep2",
+   "when": "2026-11-19T20:00:00+05:30",
+   "title": "Podcast ep 2: Apply-All Ankit and the 500 Applications",
+   "series": "podcast",
+   "video": "media/pod-ep2-full.mp4",
+   "platforms": [
+    "ig"
+   ],
+   "thumb_ms": 1200,
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 2: Apply-All Ankit and the 500 Applications\n\n500 applications. Zero interviews. The Detective opens the case file: the level, one resume for every job, and three wasted Genie wishes.\n\nApply to 20 right jobs, not 500 wrong ones.\n\nYour host, The Job Offer Detective, is a real person: the creator of Job Shift Careers. Apply-All Ankit is a made-up guest.\nFind jobs at your level: link in bio.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #ResumeTips #JobSwitch"
+  },
+  {
+   "id": "w2-freshers",
+   "when": "2026-11-20T13:00:00+05:30",
+   "title": "Job Finder for freshers",
+   "series": "jobfinder",
+   "video": "media/w2-freshers.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Fresher? Your internship isn't the job you want. 🎓\n\nWrite the role you want on your resume, like \"seeking a role as Sales Officer\". Job Finder reads it and shows entry-level jobs in that field, not internships from everywhere.\n\nTry it: link in bio.\n\nSend this to a fresher friend.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Freshers #FresherJobs #JobSearch #Campus #CareerIndia"
+  },
+  {
+   "id": "w2-kyr-clawback",
+   "when": "2026-11-20T20:00:00+05:30",
+   "title": "Know Your Rights: joining bonus clawback",
+   "series": "know-your-rights",
+   "video": "media/w2-kyr-clawback.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "₹1 lakh joining bonus. 6 months later, you leave. Do you pay it back? 😰\n\nWe asked Genie. Often, yes: leave within 12 months and you may owe all of it, or part of it. Read that clause before you sign. Not in writing? Ask HR to write it down.\n\nThis is one of Genie's 500 ready answers: no wish used. Ask Genie: link in bio.\n\nGeneral information, not legal advice.\n\nSend this to a friend with a new offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #JoiningBonus #OfferLetter #JobSwitch #HR"
+  },
+  {
+   "id": "w2-inhand-30l",
+   "when": "2026-11-21T13:00:00+05:30",
+   "title": "Real In-Hand: ₹30 lakh CTC",
+   "series": "real-in-hand",
+   "video": "media/w2-inhand-30l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 600,
+   "caption": "₹30 lakh CTC = ₹2.5 lakh a month? ₹1,65,273 actually reaches your bank. 👀\n\nBonus once a year (if paid), PF and gratuity later, ₹30,717 income tax every month. About 66% of your monthly CTC lands in your account.\n\nX-ray your own offer before you sign: link in bio.\n\nSend this to a friend weighing a ₹30 lakh offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InHandSalary #CTC #SalaryIndia #JobSwitch #OfferLetter"
+  },
+  {
+   "id": "pod-ep2-clip2",
+   "when": "2026-11-21T20:00:00+05:30",
+   "title": "Podcast ep 2, clip 2: 1 year experience, the job asked for 10",
+   "series": "podcast",
+   "video": "media/pod-ep2-clip2.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "1 year of experience. The job asked for 10. \"But sir, I'm a fast learner!\" 😅\n\nClue number one from The Job Offer Detective: check the years a job asks for before you apply. Job Finder shows them on every job card.\n\nFull episode on our page. Find jobs at your level: link in bio.\n\nSend this to a friend applying above their level.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #JobSwitch #CareerIndia"
+  },
+  {
+   "id": "w2-roast",
+   "when": "2026-11-22T13:00:00+05:30",
+   "title": "Resume Roast #1",
+   "series": "resume-roast",
+   "video": "media/w2-roast.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "Resume Roast #1 🔥\n\n\"Hard-working team player.\" \"MS Office expert.\" \"Handled sales.\" Everyone writes them. Nobody believes them.\n\nThe fix: one line, one real number. Resume Builder marks where a number would help, and never makes one up.\n\nDrop your most clichéd resume line in the comments 👇 We might roast it next.\n\nSend this to a friend whose resume says \"team player\".\n\nFollow for a new Detective case every Sunday 🕵️\n\n#ResumeRoast #ResumeTips #JobSearch #CareerIndia #Freshers"
+  },
+  {
+   "id": "w2-case-ghost-skill",
+   "when": "2026-11-22T20:00:00+05:30",
+   "title": "The Job Offer Detective: The Ghost Skill",
+   "series": "detective",
+   "video": "media/w2-case-ghost-skill.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "🕵️ The Case of the Ghost Skill\n\nA great interview. A shiny skill on the resume: Advanced Excel. Then came the test: make a pivot table. Silence. 👻\n\nThe clue: every skill on your resume is a question in your interview. List only what you can show. Resume Builder never adds a skill you don't have.\n\nA made-up case. Build an honest resume: link in bio.\n\nSend this to a friend before their next interview.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #ResumeTips #Interview #JobSearch #CareerIndia"
+  },
+  {
+   "id": "w3-guess-ceo",
+   "when": "2026-11-23T11:00:00+05:30",
+   "title": "Guess the CEO #3",
+   "series": "chai",
+   "video": "media/w3-guess-ceo.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 2500,
+   "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play!\n\nHUL, HCL, Amul, Razorpay, LinkedIn. How many did you get? Comment your score 👇\n\nPlay this week's quiz in Chai Break: link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #IndianBusiness #Quiz #Careers"
+  },
+  {
+   "id": "pod-ep2-clip3",
+   "when": "2026-11-23T18:00:00+05:30",
+   "title": "Podcast ep 2, clip 3: the three wishes",
+   "series": "podcast",
+   "video": "media/pod-ep2-clip3.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "He used all 3 wishes on this 😭\n\nApply-All Ankit's Genie wishes: 'make HR call me', 'make HR call me today', and… From episode 2 of The Job Offer Detective Podcast.\n\nApply-All Ankit is a made-up character.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #Freshers #AskGenie"
+  },
+  {
+   "id": "w3-kyr-buyout",
+   "when": "2026-11-24T11:00:00+05:30",
+   "title": "Know Your Rights: notice period buyout",
+   "series": "know-your-rights",
+   "video": "media/w3-kyr-buyout.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "New job wants you in 30 days. Your notice is 90. 😬\n\nDon't just stop going: your company can hold your relieving letter, and most new employers ask for one. 3 ways out: an early release (bring a handover plan), a buyout (days you don't serve × daily pay; check if your letter uses basic or gross), or ask your new company to pay the buyout, in the offer letter.\n\nGeneral information, not legal advice. Your case may differ.\n\nAsk Genie anything about resigning: link in bio.\n\nSend this to a friend who's stuck on notice.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #NoticePeriod #Resignation #JobSwitch #HR"
+  },
+  {
+   "id": "w3-inhand-31",
+   "when": "2026-11-24T18:00:00+05:30",
+   "title": "Real In-Hand: the 31% hike",
+   "series": "real-in-hand",
+   "video": "media/w3-inhand-31.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 900,
+   "caption": "Half the professionals in a new survey want a 31% hike to switch jobs. Is 31% more CTC 31% more in your bank? 👀\n\n₹12 lakh → ₹15.72 lakh CTC. Every month in your bank: ₹77,832 → ₹99,416. That's 27.7% more, not 31%. For 31% more in hand, you'd ask about ₹16.8 lakh.\n\nWorked out with our app's own Offer X-Ray maths (basic 50%, variable 10%, PF and gratuity in CTC, new tax regime, Maharashtra). Your offer will differ.\n\nFind your number in What CTC to ask: link in bio.\n\nSend this to a friend about to negotiate.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Salary #InHandSalary #CTC #SalaryHike #JobSwitch"
+  },
+  {
+   "id": "w3-ats",
+   "when": "2026-11-25T11:00:00+05:30",
+   "title": "Why 2-column resumes get misread",
+   "series": "resume",
+   "video": "media/w3-ats.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "Your resume looks beautiful. Hiring software may not think so. 😬\n\nMany companies run applications through hiring software called an ATS (applicant tracking system), such as Workday, SAP SuccessFactors or Oracle Taleo. Columns, icons, skill bars and text boxes often break how it reads a resume.\n\nThe fix: one column, plain headings (Experience, Skills, Education), no tables, photos or text inside pictures. Save as PDF or Word.\n\nJob Shift Careers isn't linked to or endorsed by these companies.\n\nResume Builder has 10 ATS-friendly templates: link in bio.\n\nSend this to a friend with a fancy resume.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ATS #ResumeTips #JobSearch #Freshers"
+  },
+  {
+   "id": "pod-ep2-clip4",
+   "when": "2026-11-25T18:00:00+05:30",
+   "title": "Podcast ep 2, clip 4: 20 right jobs",
+   "series": "podcast",
+   "video": "media/pod-ep2-clip4.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "Apply to 20 right jobs, not 500 wrong ones. 🎯\n\nThe Detective's verdict for Apply-All Ankit: check the years a job asks for, tailor your resume for each one, and stop applying everywhere. From episode 2 of The Job Offer Detective Podcast.\n\nApply-All Ankit is a made-up character.\n\nSend this to a friend who's applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #JobSearch #ResumeTips #JobSwitch"
+  },
+  {
+   "id": "pod-ep3",
+   "when": "2026-11-26T11:00:00+05:30",
+   "title": "Podcast ep 3: Variable Vandana and the Bonus That Never Came",
+   "series": "podcast",
+   "video": "media/pod-ep3-full.mp4",
+   "platforms": [
+    "ig"
+   ],
+   "thumb_ms": 1200,
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 3: Variable Vandana and the Bonus That Never Came\n\n₹15 lakh offer. ₹86,000 in the bank. And a bonus that never came. Three clues before you sign anything that says 'up to'.\n\nYour host, The Job Offer Detective, is a real person: the creator of Job Shift Careers. Variable Vandana is a made-up character.\n\nSend this to a friend whose offer says 'up to'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #Salary #JobOffer"
+  },
+  {
+   "id": "w3-want-next",
+   "when": "2026-11-26T18:00:00+05:30",
+   "title": "Job Finder: tell it the job you want next",
+   "series": "jobfinder",
+   "video": "media/w3-want-next.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "Want out of your current role? Job Finder needs to know. 🚪\n\nJob Finder reads your resume, so at first it shows jobs like the one you have. Tap 'Not right? Edit your details', type the job you want next, and your matches follow it. Your resume stays the same and nothing fake gets added.\n\nTry it: link in bio.\n\nSend this to a friend who wants a change.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#CareerSwitch #JobSearch #CareerChange #Jobs #JobFinder"
+  },
+  {
+   "id": "pod-ep3-clip1",
+   "when": "2026-11-27T11:00:00+05:30",
+   "title": "Podcast ep 3, clip 1: ₹15 lakh offer, ₹86,000 in the bank",
+   "series": "podcast",
+   "video": "media/pod-ep3-clip1.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "₹15 lakh offer. ₹86,000 in the bank. 😳\n\nMeet Variable Vandana, the guest on episode 3 of The Job Offer Detective Podcast. She booked the scooter the same day. The full episode is on our profile.\n\nVariable Vandana is a made-up character.\n\nSend this to a friend whose offer says 'up to'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #Salary #JobOffer"
+  },
+  {
+   "id": "w3-kyr-relieving",
+   "when": "2026-11-27T18:00:00+05:30",
+   "title": "Know Your Rights: no relieving letter?",
+   "series": "know-your-rights",
+   "video": "media/w3-kyr-relieving.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Last day done. But no relieving letter, and your new company wants it on day one. 😰\n\nFirst find out why: usually a pending handover, a notice shortfall or a company laptop. Sort that out and follow up with HR in writing; still stuck, escalate to the HR head. Tell your new company early: many accept your resignation acceptance email, payslips and full and final statement meanwhile.\n\nGeneral information, not legal advice. Your case may differ.\n\nAsk Genie anything about resigning: link in bio.\n\nSend this to a friend who's changing jobs.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #RelievingLetter #Resignation #JobSwitch #HR"
+  },
+  {
+   "id": "w3-founding",
+   "when": "2026-11-28T11:00:00+05:30",
+   "title": "Founding spots left",
+   "series": "announce",
+   "video": "media/w3-founding.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 2000,
+   "caption": "The first 100 members of Job Shift Careers get their first year free. Some of those spots are already taken; the live count is on our home page. 🎟️\n\nAfter that, a one-year pass is ₹399, with no auto-renew. Offer X-Ray, Resume Builder, Job Finder and Genie, in one place.\n\nI built it, and I'd love you to be one of the first 100. Link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobShiftCareers #FoundingMember #JobSearch #Careers #JobSwitch"
+  },
+  {
+   "id": "pod-ep3-clip2",
+   "when": "2026-11-28T18:00:00+05:30",
+   "title": "Podcast ep 3, clip 2: 'up to'",
+   "series": "podcast",
+   "video": "media/pod-ep3-clip2.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "'Up to ₹3 lakh bonus.' Read it again. 🧐\n\nUp to means the most you can get, not what you will get. Variable depends on your targets and the company's results, and it's usually paid once a year or once a quarter. From episode 3 of The Job Offer Detective Podcast.\n\nVariable Vandana is a made-up character.\n\nSend this to a friend whose offer says 'up to'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #Salary #JobOffer"
+  },
+  {
+   "id": "w3-roast2",
+   "when": "2026-11-29T11:00:00+05:30",
+   "title": "Resume Roast #2",
+   "series": "resume-roast",
+   "video": "media/w3-roast2.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "Resume Roast #2 🔥\n\n'Objective: a challenging position in a reputed organisation.' 'Responsible for sales.' 'References available on request.' Everyone writes them. Nobody reads them.\n\nThe fix: swap the objective for a 2-line summary of what you've done, start every point with an action word and a number, and drop the references line. Resume Builder writes the summary from your own lines and marks [add number] where one would help. It never makes one up. Link in bio.\n\nSend this to a friend whose resume still says 'Objective'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#ResumeRoast #Resume #ResumeTips #JobSearch #Freshers"
+  },
+  {
+   "id": "w3-case-4999",
+   "when": "2026-11-29T18:00:00+05:30",
+   "title": "The Job Offer Detective: Case #3, The ₹4,999 Offer Letter",
+   "series": "detective",
+   "video": "media/w3-case-4999.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "🕵️ Case #3: The ₹4,999 Offer Letter\n\nA dream offer, no interview, work from home. Just pay ₹4,999 for your laptop and training. 🚩\n\nThe clue: real employers never charge you to hire you. Not for training, a laptop or a 'security deposit'. Don't pay, don't share OTPs, report it.\n\nSend this to a friend who's job hunting.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #JobScam #FakeJobOffer #JobSearch #Freshers"
+  },
+  {
+   "id": "w4-guess-ceo",
+   "when": "2026-11-30T11:00:00+05:30",
+   "title": "Guess the CEO #4",
+   "series": "chai",
+   "video": "media/w4-guess-ceo.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 2500,
+   "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play! Apple, HDFC, Cadbury, Lenskart, Tata. How many did you get? Comment your score 👇 Play this week's quiz in Chai Break: link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #IndianBusiness #Quiz #Careers"
+  },
+  {
+   "id": "pod-ep3-clip3",
+   "when": "2026-11-30T18:00:00+05:30",
+   "title": "Podcast ep 3, clip 3: ₹14L beats ₹15L",
+   "series": "podcast",
+   "video": "media/pod-ep3-clip3.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "A ₹14 lakh offer that pays more every month than a ₹15 lakh one? 🤯 ₹15L with ₹3L variable: about ₹86,500 a month. ₹14L with 5% variable: about ₹96,000. From episode 3 of The Job Offer Detective Podcast. Example: basic 50%, PF and gratuity in CTC, new tax regime, Maharashtra. Your offer will differ. Variable Vandana is a made-up character.\n\nSend this to a friend comparing two offers.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #Salary #JobOffer"
+  },
+  {
+   "id": "w4-kyr-fnf",
+   "when": "2026-12-01T11:00:00+05:30",
+   "title": "Know Your Rights: full and final in 2 working days",
+   "series": "know-your-rights",
+   "video": "media/w4-kyr-fnf.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "You resigned, served your notice, returned the laptop. And HR says: full and final in 60 days. 😤 Under the Code on Wages (in force since 21 Nov 2025), wages due when you leave must be paid within two working days. That covers your salary for the last days and dues like leave encashment. Gratuity has its own 30-day limit, and PF follows its own process. Many companies still take longer, so ask HR for the date in writing. General information, not legal advice. Your case may differ. Ask Genie anything about leaving a job: link in bio.\n\nSend this to a friend serving notice.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #LabourCodes #FullAndFinal #Resignation #HR"
+  },
+  {
+   "id": "w4-inhand-50k",
+   "when": "2026-12-01T18:00:00+05:30",
+   "title": "Real In-Hand: ₹50,000 a month",
+   "series": "real-in-hand",
+   "video": "media/w4-inhand-50k.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 900,
+   "caption": "You want ₹50,000 a month in your bank. So what CTC do you ask for? 🤔 With all-fixed pay: about ₹7 lakh. If 10% of it is variable: about ₹7.8 lakh. ₹6 lakh ÷ 12 looks like ₹50,000, but PF, gratuity and tax come out first. Worked out with our app's own maths (basic 50%, PF and gratuity in CTC, new tax regime, Maharashtra). Your offer will differ. Find your number in What CTC to ask: link in bio.\n\nSend this to a friend about to negotiate.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Salary #InHandSalary #CTC #SalaryNegotiation #JobSwitch"
+  },
+  {
+   "id": "w4-task-scam",
+   "when": "2026-12-02T11:00:00+05:30",
+   "title": "Job scam: the task scam",
+   "series": "scam",
+   "video": "media/w4-task-scam.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "'Like 3 YouTube videos, earn ₹150.' Day 1, they really pay you. 💸 Then: join our VIP group, pay ₹2,000 to unlock bigger tasks. That's a task scam. The small payouts are the bait, and the deposit is the trap. Real jobs never ask you to pay to unlock work. Don't pay, don't share OTPs, and report it on 1930 or cybercrime.gov.in. Paste any job message into our job scam checker: link in bio.\n\nSend this to a friend who got a 'part-time job' message.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobScam #TaskScam #CyberFraud #PartTimeJob #JobSearch"
+  },
+  {
+   "id": "pod-ep3-clip4",
+   "when": "2026-12-02T18:00:00+05:30",
+   "title": "Podcast ep 3, clip 4: ask HR this",
+   "series": "podcast",
+   "video": "media/pod-ep3-clip4.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "Ask HR this before you sign an offer with variable pay 👇 What share of the variable was actually paid last year? If they won't say, plan your budget on 60–70% of it. Ask for the scheme in writing. From episode 3 of The Job Offer Detective Podcast. Variable Vandana is a made-up character.\n\nSend this to a friend whose offer says 'up to'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #VariablePay #JobOffer #HR"
+  },
+  {
+   "id": "pod-ep4",
+   "when": "2026-12-03T11:00:00+05:30",
+   "title": "Podcast ep 4: Fresher Farah and the ₹2 Lakh Bond",
+   "series": "podcast",
+   "video": "media/pod-ep4.mp4",
+   "platforms": [
+    "ig"
+   ],
+   "thumb_ms": 1200,
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 4: Fresher Farah and the ₹2 Lakh Bond. First job. ₹25,800 a month. And a ₹2 lakh bond on page four. Three questions to ask before you sign any bond. General information, not legal advice. Fresher Farah is a made-up character.\n\nSend this to a fresher friend with a first offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #Freshers #EmploymentBond #FirstJob"
+  },
+  {
+   "id": "w4-li-open-to-work",
+   "when": "2026-12-03T18:00:00+05:30",
+   "title": "LinkedIn #1: Open to Work",
+   "series": "linkedin",
+   "video": "media/w4-li-open-to-work.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Job hunting while you still have a job? 🤫 LinkedIn's Open to Work has two settings. 'All LinkedIn members' adds the green frame, and everyone can see it, your boss included. 'Recruiters only' shows no frame and is visible only to people using LinkedIn Recruiter. LinkedIn says it takes steps to hide it from recruiters at your current company, but can't guarantee complete privacy. So keep your current company correct on your profile, and choose recruiters only while you're employed. Job Shift Careers isn't linked to or endorsed by LinkedIn. More job search help: link in bio.\n\nSend this to a friend who's quietly looking.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#LinkedInTips #OpenToWork #JobSearch #JobSwitch #Careers"
+  },
+  {
+   "id": "pod-ep4-clip1",
+   "when": "2026-12-04T11:00:00+05:30",
+   "title": "Podcast ep 4, clip 1: ₹2 lakh bond, ₹25,800 salary",
+   "series": "podcast",
+   "video": "media/pod-ep4-clip1.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "₹2 lakh bond. ₹25,800 salary. 😳\n\nMeet Fresher Farah, the guest on episode 4 of The Job Offer Detective Podcast. First job, first offer, and a ₹2 lakh bond on page four: almost 8 months of her salary. The full episode is on our profile.\n\nFresher Farah is a made-up character.\n\nSend this to a fresher friend with a first offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #Freshers #ServiceBond #JobOffer"
+  },
+  {
+   "id": "w5-why-leaving",
+   "when": "2026-12-04T18:00:00+05:30",
+   "title": "Ask Genie: 'Why are you leaving?'",
+   "series": "genie",
+   "video": "media/w5-why-leaving.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "'Why are you leaving your job?' The wrong answer: 'My manager is toxic.' Even if it's true. 😬 Keep it short and positive: growth, a bigger role, new skills. Like: 'I've learned a lot in three years. Now I want to lead a team, and this role does that.' Never criticise your boss or company. Ask Genie for answers like this for your own job: link in bio.\n\nSend this to a friend with an interview this week.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InterviewTips #InterviewQuestions #JobInterview #JobSwitch #AskGenie"
+  },
+  {
+   "id": "w4-founding",
+   "when": "2026-12-05T11:00:00+05:30",
+   "title": "Founding spots left",
+   "series": "announce",
+   "video": "media/w4-founding.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 2000,
+   "caption": "What does ₹399 a year get you? 🧐 Offer X-Ray shows what really reaches your bank. Resume Builder makes ATS-friendly resumes and never makes things up. Job Finder shows jobs at your level. And Genie answers questions about your job. The first 100 members get their first year free; the live count is on our home page. After that, a one-year pass is ₹399, with no auto-renew. I built it for people like us, changing jobs. Link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobShiftCareers #FoundingMember #JobSearch #Careers #JobSwitch"
+  },
+  {
+   "id": "pod-ep4-clip2",
+   "when": "2026-12-05T18:00:00+05:30",
+   "title": "Podcast ep 4, clip 2: cost or penalty?",
+   "series": "podcast",
+   "video": "media/pod-ep4-clip2.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "Real training cost, or a penalty? 🧐\n\nIf your offer has a bond, ask HR in writing what the amount is for. Indian courts usually allow a company to recover a fair amount of real costs, not a penalty just for leaving. From episode 4 of The Job Offer Detective Podcast. General information, not legal advice.\n\nFresher Farah is a made-up character.\n\nSend this to a fresher friend with a first offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #Freshers #ServiceBond #JobOffer"
+  },
+  {
+   "id": "w4-roast3",
+   "when": "2026-12-06T11:00:00+05:30",
+   "title": "Resume Roast #3",
+   "series": "resume-roast",
+   "video": "media/w4-roast3.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "Resume Roast\n\n#3 🔥 'Hardworking, team player, quick learner.' 'Skills: MS Office, Internet browsing.' 'I hereby declare that the above information is true…' The fix: show it, don't claim it. Swap the adjectives for one result with a number, list the skills the job asks for that you really have, and for private jobs, drop the declaration. Resume Builder marks \\[add number\\] where one would help, and never makes one up. Link in bio.\n\nSend this to a friend whose resume still says 'I hereby declare'.\n\nFollow for a new Detective case every Sunday 🕵️ #ResumeRoast #Resume #ResumeTips #JobSearch #Freshers"
+  },
+  {
+   "id": "w4-case-counter",
+   "when": "2026-12-06T18:00:00+05:30",
+   "title": "The Job Offer Detective: Case #4, The Counter-Offer",
+   "series": "detective",
+   "video": "media/w4-case-counter.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "🕵️ Case\n\n#4: The Counter-Offer. You resign, and your boss says: +20%, please stay. 🧐 Clue 1: why did you want to leave? If it was only money, a counter-offer can work. If it was the boss, growth or the work, more money usually doesn't fix that. Clue 2: get the exact pay and start date in writing. Clue 3: compare it with the new offer line by line, in hand, not CTC.\n\nSend this to a friend who just resigned.\n\nFollow for a new Detective case every Sunday 🕵️ #TheJobOfferDetective #CounterOffer #Resignation #JobSwitch #Salary"
+  },
+  {
+   "id": "w5-guess-ceo",
+   "when": "2026-12-07T11:00:00+05:30",
+   "title": "Guess the CEO #5",
+   "series": "chai",
+   "video": "media/w5-guess-ceo.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 2500,
+   "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play! Wipro, Aadhaar, YouTube, Swiggy, Biocon. How many did you get? Comment your score 👇 Play this week's quiz in Chai Break: link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #IndianBusiness #Quiz #Careers"
+  },
+  {
+   "id": "pod-ep4-clip3",
+   "when": "2026-12-07T18:00:00+05:30",
+   "title": "Podcast ep 4, clip 3: fired, and you still pay?",
+   "series": "podcast",
+   "video": "media/pod-ep4-clip3.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "They fire you, and you still pay the bond?! 😳\n\nSome bonds don't say. Ask for the amount to come down every month you stay, and ask them to write it in: if the company ends the job, there's no bond to pay. From episode 4 of The Job Offer Detective Podcast. General information, not legal advice.\n\nFresher Farah is a made-up character.\n\nSend this to a fresher friend with a first offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #Freshers #ServiceBond #JobOffer"
+  },
+  {
+   "id": "w5-kyr-fixed-term",
+   "when": "2026-12-08T11:00:00+05:30",
+   "title": "Know Your Rights: fixed-term contract",
+   "series": "know-your-rights",
+   "video": "media/w5-kyr-fixed-term.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "On a fixed-term contract? Gratuity isn't only a 5-year thing any more. 📝 Under the Labour Codes, fixed-term employees qualify for gratuity after 1 year of service. Permanent employees still usually need 5 years. The usual formula is 15 days' wages for each year of service. Check whether your contract says 'fixed-term', and check your own numbers in our PF and gratuity tool. Some details are still being clarified, so check with HR. General information, not legal advice. Link in bio.\n\nSend this to a friend on a contract job.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #LabourCodes #Gratuity #ContractJob #HR"
+  },
+  {
+   "id": "w5-inhand-10l",
+   "when": "2026-12-08T18:00:00+05:30",
+   "title": "Real In-Hand: ₹10 LPA a month",
+   "series": "real-in-hand",
+   "video": "media/w5-inhand-10l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 900,
+   "caption": "₹10 LPA = ₹83,333 a month? Not in your bank. 👀 With all-fixed pay: about ₹72,052 a month. If 10% is variable: about ₹64,826 a month, plus the variable when it's paid. PF and gratuity sit inside your CTC, and variable usually comes once a year. Worked out with our app's own Offer X-Ray maths (basic 50%, PF and gratuity in CTC, new tax regime, Maharashtra). Your offer will differ. X-ray your own offer: link in bio.\n\nSend this to a friend with a 10 LPA offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Salary #InHandSalary #CTC #10LPA #JobOffer"
+  },
+  {
+   "id": "w5-job-words",
+   "when": "2026-12-09T11:00:00+05:30",
+   "title": "Resume: the words the job asks for",
+   "series": "resume",
+   "video": "media/w5-job-words.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "100 applications, 0 calls? 📵 Your resume might not use the job's own words. If the post says 'client relationship management' and your resume says 'handled customers', hiring software may not match them. Don't copy the job post. Use its words only for skills you really have. In Resume Builder, paste the job post to see the words it asks for and which ones your resume is missing. You choose what's true; it never adds a skill you don't have. Link in bio.\n\nSend this to a friend applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ATS #ResumeTips #JobSearch #Keywords"
+  },
+  {
+   "id": "pod-ep4-clip4",
+   "when": "2026-12-09T18:00:00+05:30",
+   "title": "Podcast ep 4, clip 4: a fresher can ask",
+   "series": "podcast",
+   "video": "media/pod-ep4-clip4.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "A fresher can ask HR this. Politely. 🙂\n\nAsk by email, before you sign: a smaller amount, a shorter period, or an amount that comes down each month. The worst they can say is no. If they do, count the bond as money you might owe. From episode 4 of The Job Offer Detective Podcast.\n\nFresher Farah is a made-up character.\n\nSend this to a fresher friend with a first offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #Freshers #ServiceBond #JobOffer"
+  },
+  {
+   "id": "pod-ep5",
+   "when": "2026-12-10T11:00:00+05:30",
+   "title": "Podcast ep 5: Joining-Bonus Jatin and the ₹25 Lakh CTC",
+   "series": "podcast",
+   "video": "media/pod-ep5.mp4",
+   "platforms": [
+    "ig"
+   ],
+   "thumb_ms": 1200,
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 5: Joining-Bonus Jatin and the ₹25 Lakh CTC. ₹25 lakh on paper. ₹1.19 lakh a month in the bank. Where did the rest go? A one-time joining bonus, ESOPs he doesn't have yet, and the real fixed pay. Joining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #JoiningBonus #ESOP"
+  },
+  {
+   "id": "w5-li-headline",
+   "when": "2026-12-10T18:00:00+05:30",
+   "title": "LinkedIn #2: the headline formula",
+   "series": "linkedin",
+   "video": "media/w5-li-headline.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Your LinkedIn headline says 'Looking for opportunities'? So do lots of others. 😬 A simple formula: your role, your area, your strength. Like 'Relationship Manager | Retail Banking | HNI and CASA growth'. Fresher? Your degree, the role you want, and one skill: 'B.Com graduate | Aspiring financial analyst | Excel and Tally'. Keep it the same as your resume, because recruiters compare the two. Job Shift Careers isn't linked to or endorsed by LinkedIn.\n\nSend this to a friend whose headline needs help.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#LinkedInTips #LinkedInHeadline #PersonalBranding #JobSearch #Careers"
+  },
+  {
+   "id": "pod-ep5-clip1",
+   "when": "2026-12-11T11:00:00+05:30",
+   "title": "Podcast ep 5, clip 1: ₹25 lakh CTC, ₹1.19 lakh a month",
+   "series": "podcast",
+   "video": "media/pod-ep5-clip1.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "₹25 lakh CTC. ₹1.19 lakh a month. 😳\n\nMeet Joining-Bonus Jatin, the guest on episode 5 of The Job Offer Detective Podcast. ₹25 lakh ÷ 12 is ₹2.08 lakh, but his first salary was ₹1,19,600. The full episode is on our profile.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+  },
+  {
+   "id": "w5-xray-sign",
+   "when": "2026-12-12T11:00:00+05:30",
+   "title": "X-ray your offer before you sign",
+   "series": "announce",
+   "video": "media/w5-xray-sign.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Got an offer letter this month? Before you sign, X-ray it. ✍️ Upload the letter, or even a photo of it, and Offer X-Ray shows what reaches your bank every month. It also points out the variable pay, the joining bonus and every 'up to'. Two minutes now can save you a year of surprises. Link in bio.\n\nSend this to a friend with an offer in hand.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobOffer #OfferLetter #InHandSalary #Salary #OfferXRay"
+  },
+  {
+   "id": "pod-ep5-clip2",
+   "when": "2026-12-12T18:00:00+05:30",
+   "title": "Podcast ep 5, clip 2: the joining bonus",
+   "series": "podcast",
+   "video": "media/pod-ep5-clip2.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "Read the joining bonus clause twice 🧐\n\nA joining bonus is paid once and taxed like salary, and many offers ask for all of it back if you leave within 12 months. So it's only really yours after a year. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+  },
+  {
+   "id": "w5-roast4",
+   "when": "2026-12-13T11:00:00+05:30",
+   "title": "Resume Roast #4: personal details",
+   "series": "resume-roast",
+   "video": "media/w5-roast4.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "Resume Roast\n\n#4 🔥 The personal details edition. Father's name, mother's name, date of birth, marital status, religion, height… this is a resume, not a matrimonial profile. The fix: name, phone, email, city and your LinkedIn link. Most private jobs don't need the rest on a resume, and HR will ask later if they do. Photos can also trip up hiring software. Use the space for what you've done. Build yours in Resume Builder: link in bio.\n\nSend this to a friend whose resume lists their height.\n\nFollow for a new Detective case every Sunday 🕵️ #ResumeRoast #Resume #ResumeTips #Freshers #JobSearch"
+  },
+  {
+   "id": "w5-case-exp-letter",
+   "when": "2026-12-13T18:00:00+05:30",
+   "title": "The Job Offer Detective: Case #5, The ₹15,000 Experience Letter",
+   "series": "detective",
+   "video": "media/w5-case-exp-letter.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "🕵️ Case\n\n#5: The ₹15,000 Experience Letter. A two-year gap, and a friend who says: pay ₹15k and get an experience letter. The offer comes. Then the background check calls the company. 🚩 The clue: never buy an experience letter. A fake document can cost you the job, even after you've joined. Show your real dates and write one honest line for the gap.\n\nSend this to a friend who's thinking of 'adjusting' their experience.\n\nFollow for a new Detective case every Sunday 🕵️ #TheJobOfferDetective #BackgroundCheck #CareerGap #Resume #JobSearch"
+  },
+  {
+   "id": "w6-guess-ceo",
+   "when": "2026-12-14T11:00:00+05:30",
+   "title": "Guess the CEO #6",
+   "series": "chai",
+   "video": "media/w6-guess-ceo.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 2500,
+   "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play! IBM, Kotak, Jaguar Land Rover, Paytm, Kurkure. How many did you get? Comment your score 👇 Play this week's quiz in Chai Break: link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #IndianBusiness #Quiz #Careers"
+  },
+  {
+   "id": "pod-ep5-clip3",
+   "when": "2026-12-14T18:00:00+05:30",
+   "title": "Podcast ep 5, clip 3: ESOPs = ₹0 for your budget",
+   "series": "podcast",
+   "video": "media/pod-ep5-clip3.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "Your ESOPs are worth ₹0. (For your budget.) 📉\n\nESOPs usually vest over three to four years, often with a one-year wait, and their value can go up or down. Plan your month on fixed pay only. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+  },
+  {
+   "id": "w6-kyr-appointment",
+   "when": "2026-12-15T11:00:00+05:30",
+   "title": "Know Your Rights: no appointment letter?",
+   "series": "know-your-rights",
+   "video": "media/w6-kyr-appointment.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Working for months, but no appointment letter? 📄 Under the Labour Codes (the OSH Code, in force since 21 Nov 2025), every employer must issue an appointment letter to every employee. It sets out your terms, and it's usually where your notice period is written. Ask HR for it politely by email, and check it matches your offer letter: same salary, same terms. General information, not legal advice. Your case may differ. Ask Genie about offer and appointment letters: link in bio.\n\nSend this to a friend who never got one.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #LabourCodes #AppointmentLetter #HR #Jobs"
+  },
+  {
+   "id": "w6-inhand-1l",
+   "when": "2026-12-15T18:00:00+05:30",
+   "title": "Real In-Hand: ₹1 lakh a month",
+   "series": "real-in-hand",
+   "video": "media/w6-inhand-1l.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 900,
+   "caption": "₹1 lakh a month in your bank. What CTC do you ask for? 🤔 With all-fixed pay, about ₹14.8 lakh, not ₹12 lakh. The ladder: ₹30,000 a month needs about ₹4.2L CTC, ₹50,000 about ₹7L, ₹75,000 about ₹10.5L, and ₹1 lakh about ₹14.8L. Worked out with our app's own maths (basic 50%, PF and gratuity in CTC, new tax regime, Maharashtra). Your offer will differ. Find your own number in What CTC to ask: link in bio.\n\nSend this to a friend about to negotiate.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Salary #InHandSalary #CTC #SalaryNegotiation #JobSwitch"
+  },
+  {
+   "id": "w6-one-page",
+   "when": "2026-12-16T11:00:00+05:30",
+   "title": "Resume: one page or two?",
+   "series": "resume",
+   "video": "media/w6-one-page.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "One page or two? 📄 Under about 5 years of experience: one page. More than that: two pages is fine. Recruiters skim, so cut anything that doesn't help you get this job, like Class 10 marks ten years into your career, every training you ever attended, or duties nobody asked about. Build a clean resume in Resume Builder: link in bio.\n\nSend this to a friend with a 3-page resume.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ResumeTips #ResumeFormat #JobSearch #Freshers"
+  },
+  {
+   "id": "pod-ep5-clip4",
+   "when": "2026-12-16T18:00:00+05:30",
+   "title": "Podcast ep 5, clip 4: ask HR these 3",
+   "series": "podcast",
+   "video": "media/pod-ep5-clip4.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "Ask HR these 3 before you sign 👇\n\n1. What's fixed every month. 2. When the joining bonus is paid, and when you'd have to return it. 3. The ESOP letter: how many, when they vest, and what happens if you leave. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+  },
+  {
+   "id": "pod-ep6",
+   "when": "2026-12-17T11:00:00+05:30",
+   "title": "Podcast ep 6: UPSC Uday and the Three-Year Gap",
+   "series": "podcast",
+   "video": "media/pod-ep6.mp4",
+   "platforms": [
+    "ig"
+   ],
+   "thumb_ms": 1200,
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 6: UPSC Uday and the Three-Year Gap. Three years of preparation. Zero years of job. And a resume with a hole in it. How to show a gap honestly, turn it into skills, and pick the right first jobs. UPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #UPSC #Resume"
+  },
+  {
+   "id": "w6-li-about",
+   "when": "2026-12-17T18:00:00+05:30",
+   "title": "LinkedIn #3: the About section in 3 lines",
+   "series": "linkedin",
+   "video": "media/w6-li-about.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Empty LinkedIn About section? Or a copy-paste of your resume? 😬 Three lines are enough. Line 1: who you are, your role and years of experience. Line 2: your proof, one result with a number. Line 3: what you want next. Like: 'Relationship manager, six years in retail banking. Grew my CASA book 18% last year. Now looking to lead a wealth team.' Write it in first person, the way you'd say it. Job Shift Careers isn't linked to or endorsed by LinkedIn.\n\nSend this to a friend with an empty About section.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#LinkedInTips #LinkedInProfile #PersonalBranding #JobSearch #Careers"
+  },
+  {
+   "id": "pod-ep6-clip1",
+   "when": "2026-12-18T11:00:00+05:30",
+   "title": "Podcast ep 6, clip 1: 3 years of UPSC, 0 years of job",
+   "series": "podcast",
+   "video": "media/pod-ep6-clip1.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "3 years of UPSC. 0 years of job. 😅\n\nMeet UPSC Uday, the guest on episode 6 of The Job Offer Detective Podcast. Now he wants a private job, and his resume has a three-year hole. The full episode is on our profile.\n\nUPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #Resume #UPSC"
+  },
+  {
+   "id": "w6-tmay",
+   "when": "2026-12-18T18:00:00+05:30",
+   "title": "Ask Genie: 'Tell me about yourself'",
+   "series": "genie",
+   "video": "media/w6-tmay.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 3000,
+   "caption": "'Tell me about yourself.' Please don't start with your school. 😅 Keep it to about a minute: your current role, two or three results you're proud of, and why this role is your next step. Skip the life story. Ask Genie to help you shape yours for your own job: link in bio.\n\nSend this to a friend with an interview tomorrow.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InterviewTips #TellMeAboutYourself #JobInterview #Freshers #AskGenie"
+  },
+  {
+   "id": "w6-jan-switch",
+   "when": "2026-12-19T11:00:00+05:30",
+   "title": "Switching in January? Start now",
+   "series": "jobfinder",
+   "video": "media/w6-jan-switch.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "Planning to switch jobs in January? Start now, not after New Year. 📅 1. Update your resume with this year's results while you still remember the numbers. 2. Paste it into Job Finder and tell it the job you want next. 3. X-ray every offer before you sign. Then in January you're choosing, not searching. All three are in one place: link in bio.\n\nSend this to a friend who says 'next year pakka'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobSwitch #NewYearNewJob #JobSearch #CareerGoals #Resume"
+  },
+  {
+   "id": "pod-ep6-clip2",
+   "when": "2026-12-19T18:00:00+05:30",
+   "title": "Podcast ep 6, clip 2: never stretch dates",
+   "series": "podcast",
+   "video": "media/pod-ep6-clip2.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1000,
+   "caption": "Never stretch dates to hide a gap 🚩\n\nBackground checks call your old companies, and a stretched date can cost you the job, even after you join. Show the real dates and give the gap one honest line, like: Career break, civil services preparation, 2023–2026. From episode 6 of The Job Offer Detective Podcast.\n\nUPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #Resume #UPSC"
+  },
+  {
+   "id": "w6-roast5",
+   "when": "2026-12-20T11:00:00+05:30",
+   "title": "Resume Roast #5",
+   "series": "resume-roast",
+   "video": "media/w6-roast5.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1200,
+   "caption": "Resume Roast\n\n#5 🔥 'cutiepie007@…' 'Hobbies: listening music, watching movies, sleeping.' And 3 pages, for a fresher. The fix: an email with your name. Hobbies only if they show something (ran a half marathon? keep it). And one page if you have under about 5 years of experience. Resume Builder: one clean column, and it never makes anything up. Link in bio.\n\nSend this to a friend whose email is still from school.\n\nFollow for a new Detective case every Sunday 🕵️ #ResumeRoast #Resume #ResumeTips #Freshers #JobSearch"
+  },
+  {
+   "id": "w6-case-shrinking",
+   "when": "2026-12-20T18:00:00+05:30",
+   "title": "The Job Offer Detective: Case #6, The Shrinking In-Hand",
+   "series": "detective",
+   "video": "media/w6-case-shrinking.mp4",
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "thumb_ms": 1500,
+   "caption": "🕵️ Case\n\n#6: The Shrinking In-Hand. Same job, same ₹12 lakh CTC, but ₹5,060 less in the bank this month. 😳 The clue: under the Labour Codes, basic and similar pay must be at least half of your pay when PF and gratuity are worked out. So your basic may go up, and with it your PF and gratuity. In this example, ₹4,216 more goes into your PF every month (your share and your company's). Less in your pocket today, more in your savings later. Example: ₹12L CTC, PF on full basic, gratuity in CTC, new tax regime, Maharashtra. Your payslip will differ.\n\nSend this to a friend whose salary just changed.\n\nFollow for a new Detective case every Sunday 🕵️ #TheJobOfferDetective #LabourCodes #Salary #PF #InHandSalary"
+  }
+ ]
 }
