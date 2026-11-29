@@ -1,0 +1,30 @@
+name: Adzuna test fetch (manual only)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: adzuna-test
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Fetch (max 25 calls)
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+        run: node tools/adzuna_test.mjs
+      - name: Save results to branch data-adzuna (not main)
+        if: always()
+        run: |
+          mkdir -p /tmp/res && cp -r out/* /tmp/res/ 2>/dev/null || true
+          git config user.name "adzuna-test" && git config user.email "actions@users.noreply.github.com"
+          git switch --orphan data-adzuna && git rm -rf --quiet . >/dev/null 2>&1 || true
+          cp /tmp/res/* . 2>/dev/null || true
+          git add -A && git commit -m "Adzuna test results $(date -u +%FT%TZ)" && git push -f origin data-adzuna
