@@ -1,0 +1,1049 @@
+{
+  "saved": "2026-11-29T10:51:11.033Z",
+  "day": "2026-11-29",
+  "accounts": {
+    "ig": {
+      "id": "17841409529497261",
+      "followers_count": 24,
+      "media_count": 55,
+      "username": "jobshiftcareers"
+    },
+    "fb": {
+      "name": "Job Shift Careers",
+      "followers_count": 33,
+      "fan_count": 33,
+      "id": "1462508346926284"
+    }
+  },
+  "posts": [
+    {
+      "id": "inhand-12l",
+      "when": "2026-11-03T19:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹12 lakh CTC",
+      "ig": {
+        "views": 192,
+        "reach": 136,
+        "likes": 7,
+        "comments": 2,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 10,
+        "ig_reels_avg_watch_time": 4887
+      },
+      "ig_link": "https://www.instagram.com/reel/DfSBzakkeBu/",
+      "fb": {
+        "blue_reels_play_count": 5,
+        "post_video_avg_time_watched": 19981,
+        "post_video_social_actions": {
+          "COMMENT": 1
+        }
+      },
+      "fb_link": "https://www.facebook.com/reel/28888684974157907"
+    },
+    {
+      "id": "inhand-18l",
+      "when": "2026-11-04T19:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹18 lakh CTC",
+      "ig": {
+        "views": 78,
+        "reach": 62,
+        "likes": 3,
+        "comments": 1,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 4203
+      },
+      "ig_link": "https://www.instagram.com/reel/DfUkk4KCgGe/",
+      "fb": {
+        "blue_reels_play_count": 7,
+        "post_video_avg_time_watched": 2925,
+        "post_video_social_actions": {
+          "COMMENT": 2
+        }
+      },
+      "fb_link": "https://www.facebook.com/reel/1423088360014939"
+    },
+    {
+      "id": "inhand-6l",
+      "when": "2026-11-05T19:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹6 lakh CTC",
+      "ig": {
+        "views": 83,
+        "reach": 69,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 4203
+      },
+      "ig_link": "https://www.instagram.com/reel/DfXJX3eiKPa/",
+      "fb": {
+        "blue_reels_play_count": 6,
+        "post_video_avg_time_watched": 3591,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/4604811699787701"
+    },
+    {
+      "id": "inhand-25l",
+      "when": "2026-11-06T19:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹25 lakh CTC",
+      "ig": {
+        "views": 44,
+        "reach": 38,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 4126
+      },
+      "ig_link": "https://www.instagram.com/reel/DfZuKrRDbWm/",
+      "fb": {
+        "blue_reels_play_count": 10,
+        "post_video_avg_time_watched": 1491,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2522620901561497"
+    },
+    {
+      "id": "pod-ep1",
+      "when": "2026-11-09T11:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 1: CTC Chacha and the One-Lakh Lie",
+      "ig": {
+        "views": 307,
+        "reach": 207,
+        "likes": 11,
+        "comments": 1,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 14,
+        "ig_reels_avg_watch_time": 10345
+      },
+      "ig_link": "https://www.instagram.com/reel/DfglzyimfIl/"
+    },
+    {
+      "id": "w1-genie-hero",
+      "when": "2026-11-09T19:00:00+05:30",
+      "series": "genie",
+      "title": "Genie's 3 wishes: hero",
+      "ig": {
+        "views": 170,
+        "reach": 112,
+        "likes": 13,
+        "comments": 2,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 16,
+        "ig_reels_avg_watch_time": 7099
+      },
+      "ig_link": "https://www.instagram.com/reel/DfhcjxKk04d/",
+      "fb": {
+        "blue_reels_play_count": 5,
+        "post_video_avg_time_watched": 3443,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2343745923115870"
+    },
+    {
+      "id": "w1-jobfinder-15yrs",
+      "when": "2026-11-10T11:00:00+05:30",
+      "series": "jobfinder",
+      "title": "Job Finder: 15 years ≠ Sales Officer",
+      "ig": {
+        "views": 297,
+        "reach": 211,
+        "likes": 25,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 26,
+        "ig_reels_avg_watch_time": 6532
+      },
+      "ig_link": "https://www.instagram.com/reel/DfjKasREVgC/",
+      "fb": {
+        "blue_reels_play_count": 5,
+        "post_video_avg_time_watched": 4114,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1159716436643290"
+    },
+    {
+      "id": "pod-ep1-clip1",
+      "when": "2026-11-10T19:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 1, clip 1: 12 LPA = ₹1 lakh a month?",
+      "ig": {
+        "views": 258,
+        "reach": 193,
+        "likes": 9,
+        "comments": 6,
+        "shares": 2,
+        "saved": 0,
+        "total_interactions": 18,
+        "ig_reels_avg_watch_time": 16792
+      },
+      "ig_link": "https://www.instagram.com/reel/DfkBWqZIWDH/",
+      "fb": {
+        "blue_reels_play_count": 5,
+        "post_video_avg_time_watched": 3828,
+        "post_video_social_actions": {
+          "COMMENT": 1
+        }
+      },
+      "fb_link": "https://www.facebook.com/reel/2273290830273411"
+    },
+    {
+      "id": "w1-resume-robot",
+      "when": "2026-11-11T11:00:00+05:30",
+      "series": "resume",
+      "title": "Resume: a robot rejected you",
+      "ig": {
+        "views": 101,
+        "reach": 78,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 4891
+      },
+      "ig_link": "https://www.instagram.com/reel/DflvNuFDB1p/",
+      "fb": {
+        "blue_reels_play_count": 5,
+        "post_video_avg_time_watched": 1775,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1108403358734186"
+    },
+    {
+      "id": "w1-inhand-8l",
+      "when": "2026-11-11T19:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹8 lakh CTC",
+      "ig": {
+        "views": 124,
+        "reach": 104,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 2903
+      },
+      "ig_link": "https://www.instagram.com/reel/DfmmJlzkof7/",
+      "fb": {
+        "blue_reels_play_count": 2,
+        "post_video_avg_time_watched": 1247,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1850816343001914"
+    },
+    {
+      "id": "w1-genie-notice",
+      "when": "2026-11-12T11:00:00+05:30",
+      "series": "genie",
+      "title": "Genie wish: Can I negotiate my 90-day notice?",
+      "ig": {
+        "views": 128,
+        "reach": 111,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 4041
+      },
+      "ig_link": "https://www.instagram.com/reel/DfoUAf6nJbb/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 2294,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1685684013187110"
+    },
+    {
+      "id": "pod-ep1-clip2",
+      "when": "2026-11-12T19:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 1, clip 2: your salary is nobody's business",
+      "ig": {
+        "views": 1177,
+        "reach": 1058,
+        "likes": 20,
+        "comments": 0,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 23,
+        "ig_reels_avg_watch_time": 11562
+      },
+      "ig_link": "https://www.instagram.com/reel/DfpK8QvDZM1/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 12483,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/29469982005972256"
+    },
+    {
+      "id": "w1-not-my-level",
+      "when": "2026-11-13T11:00:00+05:30",
+      "series": "jobfinder",
+      "title": "Job Finder: Not my level",
+      "ig": {
+        "views": 61,
+        "reach": 45,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 2966
+      },
+      "ig_link": "https://www.instagram.com/reel/Dfq43KQkziw/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1355459523228981"
+    },
+    {
+      "id": "w1-inhand-15l",
+      "when": "2026-11-13T19:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹15 lakh CTC",
+      "ig": {
+        "views": 124,
+        "reach": 107,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 4342
+      },
+      "ig_link": "https://www.instagram.com/reel/DfrvvE9Cakr/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1454230410236796"
+    },
+    {
+      "id": "w1-slideshow-years",
+      "when": "2026-11-14T11:00:00+05:30",
+      "series": "slideshow",
+      "title": "Slideshow: How many years does each job really need?",
+      "ig": {
+        "views": 91,
+        "reach": 80,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 3112
+      },
+      "ig_link": "https://www.instagram.com/reel/DftdmJtjFOq/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2452570062239821"
+    },
+    {
+      "id": "pod-ep1-clip3",
+      "when": "2026-11-14T19:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 1, clip 3: is your bonus really your salary?",
+      "ig": {
+        "views": 232,
+        "reach": 184,
+        "likes": 11,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 12,
+        "ig_reels_avg_watch_time": 6541
+      },
+      "ig_link": "https://www.instagram.com/reel/DfuUh5ClDVc/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2725892094493442"
+    },
+    {
+      "id": "w1-chai-teaser",
+      "when": "2026-11-15T11:00:00+05:30",
+      "series": "chai",
+      "title": "Chai Break: New Guess the CEO tomorrow",
+      "ig": {
+        "views": 47,
+        "reach": 43,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 1595
+      },
+      "ig_link": "https://www.instagram.com/reel/DfwCdT_Gf-z/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/3438081473031023"
+    },
+    {
+      "id": "w1-case-wrong-level",
+      "when": "2026-11-15T19:00:00+05:30",
+      "series": "detective",
+      "title": "The Job Offer Detective: The Case of the Wrong-Level Job",
+      "ig": {
+        "views": 243,
+        "reach": 146,
+        "likes": 14,
+        "comments": 0,
+        "shares": 1,
+        "saved": 1,
+        "total_interactions": 16,
+        "ig_reels_avg_watch_time": 6986
+      },
+      "ig_link": "https://www.instagram.com/reel/Dfw5Vs3FjmX/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/872729282591561"
+    },
+    {
+      "id": "w2-guess-ceo",
+      "when": "2026-11-16T13:00:00+05:30",
+      "series": "chai",
+      "title": "Guess the CEO: week 2",
+      "ig": {
+        "views": 166,
+        "reach": 111,
+        "likes": 3,
+        "comments": 0,
+        "shares": 1,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 3817
+      },
+      "ig_link": "https://www.instagram.com/reel/DfzCfc0DXbM/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2198489604110675"
+    },
+    {
+      "id": "w2-inhand-40l",
+      "when": "2026-11-16T20:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹40 lakh CTC",
+      "ig": {
+        "views": 126,
+        "reach": 98,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "ig_reels_avg_watch_time": 4515
+      },
+      "ig_link": "https://www.instagram.com/reel/Df0JOdplAvf/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2644091739364716"
+    },
+    {
+      "id": "w2-kyr-fnf",
+      "when": "2026-11-17T13:00:00+05:30",
+      "series": "know-your-rights",
+      "title": "Know Your Rights: full and final",
+      "ig": {
+        "views": 330,
+        "reach": 290,
+        "likes": 5,
+        "comments": 0,
+        "shares": 1,
+        "saved": 3,
+        "total_interactions": 9,
+        "ig_reels_avg_watch_time": 6778
+      },
+      "ig_link": "https://www.instagram.com/reel/Df12XgdDblP/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1812485043203708"
+    },
+    {
+      "id": "pod-ep1-clip4",
+      "when": "2026-11-17T20:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 1, clip 4: PF + gratuity are in your CTC, not your bank",
+      "ig": {
+        "views": 113,
+        "reach": 106,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 6268
+      },
+      "ig_link": "https://www.instagram.com/reel/Df204EcDwKQ/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1617703880106568"
+    },
+    {
+      "id": "w2-tailor",
+      "when": "2026-11-18T13:00:00+05:30",
+      "series": "resume",
+      "title": "Tailor your resume in one tap",
+      "ig": {
+        "views": 112,
+        "reach": 74,
+        "likes": 8,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 10,
+        "ig_reels_avg_watch_time": 6506
+      },
+      "ig_link": "https://www.instagram.com/reel/Df3-nTElCEK/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 7772,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1120454740903142"
+    },
+    {
+      "id": "w2-inhand-20l",
+      "when": "2026-11-18T20:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹20 lakh CTC",
+      "ig": {
+        "views": 176,
+        "reach": 142,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 3553
+      },
+      "ig_link": "https://www.instagram.com/reel/Df4ulJYiYPF/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 1103,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1524657606141190"
+    },
+    {
+      "id": "pod-ep2-clip1",
+      "when": "2026-11-19T13:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 2, clip 1: 500 applications, 0 interviews",
+      "ig": {
+        "views": 182,
+        "reach": 137,
+        "likes": 10,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 10,
+        "ig_reels_avg_watch_time": 5431
+      },
+      "ig_link": "https://www.instagram.com/reel/Df6jTeGicEA/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1039343605848931"
+    },
+    {
+      "id": "pod-ep2",
+      "when": "2026-11-19T20:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 2: Apply-All Ankit and the 500 Applications",
+      "ig": {
+        "views": 111,
+        "reach": 82,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 11427
+      },
+      "ig_link": "https://www.instagram.com/reel/Df7TYNNlUd4/"
+    },
+    {
+      "id": "w2-freshers",
+      "when": "2026-11-20T13:00:00+05:30",
+      "series": "jobfinder",
+      "title": "Job Finder for freshers",
+      "ig": {
+        "views": 200,
+        "reach": 173,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 2170
+      },
+      "ig_link": "https://www.instagram.com/reel/Df9IGhnji1N/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1450584293859047"
+    },
+    {
+      "id": "w2-kyr-clawback",
+      "when": "2026-11-20T20:00:00+05:30",
+      "series": "know-your-rights",
+      "title": "Know Your Rights: joining bonus clawback",
+      "ig": {
+        "views": 88,
+        "reach": 68,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 5,
+        "ig_reels_avg_watch_time": 4516
+      },
+      "ig_link": "https://www.instagram.com/reel/Df94LEWlTpJ/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1086406574431870"
+    },
+    {
+      "id": "w2-inhand-30l",
+      "when": "2026-11-21T13:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: ₹30 lakh CTC",
+      "ig": {
+        "views": 137,
+        "reach": 95,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 4443
+      },
+      "ig_link": "https://www.instagram.com/reel/Df_s_8qEVuj/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2126118334761332"
+    },
+    {
+      "id": "pod-ep2-clip2",
+      "when": "2026-11-21T20:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 2, clip 2: 1 year experience, the job asked for 10",
+      "ig": {
+        "views": 173,
+        "reach": 146,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 6228
+      },
+      "ig_link": "https://www.instagram.com/reel/DgAc9t-AAY5/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1687154916468695"
+    },
+    {
+      "id": "w2-roast",
+      "when": "2026-11-22T13:00:00+05:30",
+      "series": "resume-roast",
+      "title": "Resume Roast #1",
+      "ig": {
+        "views": 120,
+        "reach": 97,
+        "likes": 7,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 4110
+      },
+      "ig_link": "https://www.instagram.com/reel/DgCRyvxDv7E/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1147320651355585"
+    },
+    {
+      "id": "w2-case-ghost-skill",
+      "when": "2026-11-22T20:00:00+05:30",
+      "series": "detective",
+      "title": "The Job Offer Detective: The Ghost Skill",
+      "ig": {
+        "views": 86,
+        "reach": 70,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 6,
+        "ig_reels_avg_watch_time": 4660
+      },
+      "ig_link": "https://www.instagram.com/reel/DgDBwwPjHLz/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 3002,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1132460536428747"
+    },
+    {
+      "id": "w3-guess-ceo",
+      "when": "2026-11-23T11:00:00+05:30",
+      "series": "chai",
+      "title": "Guess the CEO #3",
+      "ig": {
+        "views": 134,
+        "reach": 100,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 4029
+      },
+      "ig_link": "https://www.instagram.com/reel/DgEoz19oHZY/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1017428014040684"
+    },
+    {
+      "id": "pod-ep2-clip3",
+      "when": "2026-11-23T18:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 2, clip 3: the three wishes",
+      "ig": {
+        "views": 132,
+        "reach": 107,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 4103
+      },
+      "ig_link": "https://www.instagram.com/reel/DgFY109jmiM/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/3354252561432766"
+    },
+    {
+      "id": "w3-kyr-buyout",
+      "when": "2026-11-24T11:00:00+05:30",
+      "series": "know-your-rights",
+      "title": "Know Your Rights: notice period buyout",
+      "ig": {
+        "views": 161,
+        "reach": 140,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 9414
+      },
+      "ig_link": "https://www.instagram.com/reel/DgHNrdHjYzl/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1469501205129955"
+    },
+    {
+      "id": "w3-inhand-31",
+      "when": "2026-11-24T18:00:00+05:30",
+      "series": "real-in-hand",
+      "title": "Real In-Hand: the 31% hike",
+      "ig": {
+        "views": 57,
+        "reach": 42,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "ig_reels_avg_watch_time": 3987
+      },
+      "ig_link": "https://www.instagram.com/reel/DgH9pXqgQ1C/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2096490571039945"
+    },
+    {
+      "id": "w3-ats",
+      "when": "2026-11-25T11:00:00+05:30",
+      "series": "resume",
+      "title": "Why 2-column resumes get misread",
+      "ig": {
+        "views": 41,
+        "reach": 42,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 2654
+      },
+      "ig_link": "https://www.instagram.com/reel/DgJyYh5i21L/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/3431704087015379"
+    },
+    {
+      "id": "pod-ep2-clip4",
+      "when": "2026-11-25T18:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 2, clip 4: 20 right jobs",
+      "ig": {
+        "views": 90,
+        "reach": 73,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 8,
+        "ig_reels_avg_watch_time": 4573
+      },
+      "ig_link": "https://www.instagram.com/reel/DgKicjZt26f/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 1888,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1738333727846631"
+    },
+    {
+      "id": "pod-ep3",
+      "when": "2026-11-26T11:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 3: Variable Vandana and the Bonus That Never Came",
+      "ig": {
+        "views": 165,
+        "reach": 127,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 7912
+      },
+      "ig_link": "https://www.instagram.com/reel/DgMXMxoToiG/"
+    },
+    {
+      "id": "w3-want-next",
+      "when": "2026-11-26T18:00:00+05:30",
+      "series": "jobfinder",
+      "title": "Job Finder: tell it the job you want next",
+      "ig": {
+        "views": 72,
+        "reach": 44,
+        "likes": 3,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 4061
+      },
+      "ig_link": "https://www.instagram.com/reel/DgNHO_BPHoo/",
+      "fb": {
+        "blue_reels_play_count": 2,
+        "post_video_avg_time_watched": 14686,
+        "post_video_social_actions": {
+          "COMMENT": 2
+        }
+      },
+      "fb_link": "https://www.facebook.com/reel/1677656387333601"
+    },
+    {
+      "id": "pod-ep3-clip1",
+      "when": "2026-11-27T11:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 3, clip 1: ₹15 lakh offer, ₹86,000 in the bank",
+      "ig": {
+        "views": 178,
+        "reach": 147,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 7766
+      },
+      "ig_link": "https://www.instagram.com/reel/DgO79SWRYaj/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 25667,
+        "post_video_social_actions": {
+          "COMMENT": 1
+        }
+      },
+      "fb_link": "https://www.facebook.com/reel/1819819659222412"
+    },
+    {
+      "id": "w3-kyr-relieving",
+      "when": "2026-11-27T18:00:00+05:30",
+      "series": "know-your-rights",
+      "title": "Know Your Rights: no relieving letter?",
+      "ig": {
+        "views": 113,
+        "reach": 96,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 3,
+        "ig_reels_avg_watch_time": 5473
+      },
+      "ig_link": "https://www.instagram.com/reel/DgPsCOLBP1C/",
+      "fb": {
+        "blue_reels_play_count": 1,
+        "post_video_avg_time_watched": 12160,
+        "post_video_social_actions": {
+          "COMMENT": 1
+        }
+      },
+      "fb_link": "https://www.facebook.com/reel/1299314839053548"
+    },
+    {
+      "id": "w3-founding",
+      "when": "2026-11-28T11:00:00+05:30",
+      "series": "announce",
+      "title": "Founding spots left",
+      "ig": {
+        "views": 67,
+        "reach": 52,
+        "likes": 3,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 4,
+        "ig_reels_avg_watch_time": 3433
+      },
+      "ig_link": "https://www.instagram.com/reel/DgRgv_8yOqp/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/2147561899223364"
+    },
+    {
+      "id": "pod-ep3-clip2",
+      "when": "2026-11-28T18:00:00+05:30",
+      "series": "podcast",
+      "title": "Podcast ep 3, clip 2: 'up to'",
+      "ig": {
+        "views": 161,
+        "reach": 119,
+        "likes": 6,
+        "comments": 1,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 7,
+        "ig_reels_avg_watch_time": 4848
+      },
+      "ig_link": "https://www.instagram.com/reel/DgSQ0JNPwVb/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1678037627045983"
+    },
+    {
+      "id": "w3-roast2",
+      "when": "2026-11-29T11:00:00+05:30",
+      "series": "resume-roast",
+      "title": "Resume Roast #2",
+      "ig": {
+        "views": 77,
+        "reach": 57,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "ig_reels_avg_watch_time": 3561
+      },
+      "ig_link": "https://www.instagram.com/reel/DgUFihbuCVg/",
+      "fb": {
+        "blue_reels_play_count": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_social_actions": {}
+      },
+      "fb_link": "https://www.facebook.com/reel/1479971700793925"
+    }
+  ]
+}
