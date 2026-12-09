@@ -6,6 +6,10 @@
 //   node poster/post.mjs --check    TEST ONLY: upload each upcoming reel to Instagram and wait until Instagram
 //                                   accepts it, but DON'T publish (nothing appears on the account)
 //   node poster/post.mjs --dry      print what would happen, call nothing
+//
+// 9 Dec 2026 (Imran): an entry's "ig_comment" is posted by @jobshiftcareers as the first comment on its Instagram reel,
+// right after the reel goes up. Meta has no way to PIN a comment, so pin it by hand in the app if wanted (long-press › Pin).
+// A comment that fails is retried on the next runs (3 tries, only within 48 h of the reel); the reel itself is never redone.
 import fs from "node:fs";
 import { CFG, g, sleep, mediaUrl, reachable } from "./graph.mjs";
 
@@ -72,12 +76,39 @@ async function postFB(p, url) {
   return { id: st.video_id, link: `https://www.facebook.com/reel/${st.video_id}` };
 }
 
+// ---------- Instagram: our own first comment on the reel ----------
+const TRIED = new Set();   // one try per reel per run
+async function igComment(p, st) {
+  const ig = st && st.ig;
+  if (!p.ig_comment || !ig || !ig.id || ig.comment || TRIED.has(p.id)) return false;
+  TRIED.add(p.id);
+  if ((st.ig_comment_tries || 0) >= 3 || (ig.at && now - new Date(ig.at) > 48 * 3600e3)) return false;
+  try {
+    const c = await g("POST", `${ig.id}/comments`, { message: p.ig_comment });
+    ig.comment = c.id; delete st.ig_comment_error; delete st.ig_comment_tries;
+    log(`${p.id}: first comment posted on Instagram (pin it by hand if wanted)`);
+  } catch (e) {
+    st.ig_comment_error = e.message.slice(0, 300); st.ig_comment_tries = (st.ig_comment_tries || 0) + 1;
+    log(`${p.id}: first comment FAILED (try ${st.ig_comment_tries} of 3): ${e.message}`);
+  }
+  return true;
+}
+const badComment = p => p.ig_comment && (typeof p.ig_comment !== "string" || p.ig_comment.length > 2200 || (p.ig_comment.match(/#/g) || []).length > 30);
+
 async function main() {
   if (!DRY && (!CFG.token || (!CFG.ig && !CFG.page))) { log("Not set up yet: META_TOKEN, IG_USER_ID / FB_PAGE_ID are missing. Nothing to do."); return; }
   // "test": true entries are never published; they exist only for the --check test
   const due = sched.filter(p => p.id && p.video && p.when && p.paused !== true && (CHECK ? (p.test === true || new Date(p.when) > now) : (p.test !== true && new Date(p.when) <= now)));
-  if (!due.length) { log(CHECK ? "No upcoming reels to test." : "Nothing due."); return; }
   let changed = false, failed = 0;
+  if (CHECK) for (const p of sched.filter(x => x.ig_comment && x.paused !== true && (x.test === true || new Date(x.when) > now)))
+    log(`${p.id}: first comment ${badComment(p) ? "NOT OK (over 2,200 letters or 30 hashtags)" : "ready"}: "${p.ig_comment.slice(0, 80)}${p.ig_comment.length > 80 ? "…" : ""}"`);
+  if (CHECK && sched.some(x => x.ig_comment)) {
+    const perms = await g("GET", "me/permissions").catch(() => null);
+    const okp = perms && perms.data && perms.data.some(x => x.permission === "instagram_manage_comments" && x.status === "granted");
+    log(perms ? (okp ? "TEST OK, the Meta key may post comments (instagram_manage_comments)" : "TEST PROBLEM: the Meta key may NOT post comments: add instagram_manage_comments") : "Couldn't read the Meta key's permissions (run whoami)");
+    if (perms && !okp) failed++;
+  }
+  if (!due.length) log(CHECK ? "No upcoming reels to test." : "Nothing due.");
   for (const p of due) {
     const url = mediaUrl(p.video), where = p.platforms || ["ig", "fb"];
     const st = state[p.id] || (state[p.id] = {});
@@ -97,12 +128,15 @@ async function main() {
         const r = w === "ig" ? await postIG(p, url) : await postFB(p, url);
         st[w] = { ...r, at: new Date().toISOString() }; delete st[w + "_error"]; changed = true;
         log(`${p.id}: posted to ${w === "ig" ? "Instagram" : "Facebook"} ${r.link}`);
+        if (w === "ig") await igComment(p, st);
       } catch (e) {
         failed++; log(`${p.id}: ${w} FAILED: ${e.message}`);
         if (!CHECK) { st[w + "_error"] = e.message.slice(0, 300); st[w + "_tries"] = (st[w + "_tries"] || 0) + 1; changed = true; }
       }
     }
   }
+  // first comments still missing on reels posted in an earlier run (a failed try, or a comment added to the schedule later)
+  if (!CHECK && !DRY) for (const p of sched) if (await igComment(p, state[p.id])) changed = true;
   if (changed && !DRY) save();   // --dry never writes state (7 Nov: a dry run with a future POSTER_NOW had marked this week as skipped)
   if (failed) process.exitCode = CHECK ? 1 : 0;   // a failed post is recorded and retried; the run itself stays green
 }

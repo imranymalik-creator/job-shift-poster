@@ -1,5 +1,5 @@
 {
- "note": "One entry per reel. when = India time. video = a file in media/. platforms: ig (Instagram) and/or fb (Facebook Page). ig_collaborators = Instagram usernames invited as collaborators (max 3). Claude adds the week's reels here every Saturday after Imran approves them. Set \"paused\": true to hold one back.",
+ "note": "One entry per reel. when = India time. video = a file in media/. platforms: ig (Instagram) and/or fb (Facebook Page). ig_collaborators = Instagram usernames invited as collaborators (max 3). Claude adds the week's reels here every Saturday after Imran approves them. Set \"paused\": true to hold one back. ig_comment = the first comment @jobshiftcareers posts on the Instagram reel right after it goes up (Meta can't pin it: pin by hand if wanted).",
  "posts": [
   {
    "id": "test-001",
@@ -852,7 +852,8 @@
     "fb"
    ],
    "thumb_ms": 1200,
-   "caption": "100 applications, 0 calls? 📵 Your resume might not use the job's own words. If the post says 'client relationship management' and your resume says 'handled customers', hiring software may not match them. Don't copy the job post. Use its words only for skills you really have. In Resume Builder, paste the job post to see the words it asks for and which ones your resume is missing. You choose what's true; it never adds a skill you don't have. Link in bio.\n\nSend this to a friend applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ATS #ResumeTips #JobSearch #Keywords"
+   "caption": "100 applications, 0 calls? 📵 Your resume might not use the job's own words. If the post says 'client relationship management' and your resume says 'handled customers', hiring software may not match them. Don't copy the job post. Use its words only for skills you really have. In Resume Builder, paste the job post to see the words it asks for and which ones your resume is missing. You choose what's true; it never adds a skill you don't have. Link in bio.\n\nSend this to a friend applying everywhere.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ATS #ResumeTips #JobSearch #Keywords",
+   "ig_comment": "Which job-post words does your resume keep missing? Comment one 👇 Paste any job post into Resume Builder to see the words it asks for: link in bio."
   },
   {
    "id": "pod-ep4-clip4",
@@ -865,7 +866,8 @@
     "fb"
    ],
    "thumb_ms": 1000,
-   "caption": "A fresher can ask HR this. Politely. 🙂\n\nAsk by email, before you sign: a smaller amount, a shorter period, or an amount that comes down each month. The worst they can say is no. If they do, count the bond as money you might owe. From episode 4 of The Job Offer Detective Podcast.\n\nFresher Farah is a made-up character.\n\nSend this to a fresher friend with a first offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #Freshers #ServiceBond #JobOffer"
+   "caption": "A fresher can ask HR this. Politely. 🙂\n\nAsk by email, before you sign: a smaller amount, a shorter period, or an amount that comes down each month. The worst they can say is no. If they do, count the bond as money you might owe. From episode 4 of The Job Offer Detective Podcast.\n\nFresher Farah is a made-up character.\n\nSend this to a fresher friend with a first offer.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #Freshers #ServiceBond #JobOffer",
+   "ig_comment": "Freshers: did your first offer have a bond? How much, and for how long? 👇 The full episode 4 is on our profile."
   },
   {
    "id": "pod-ep5",
@@ -877,7 +879,8 @@
     "ig"
    ],
    "thumb_ms": 1200,
-   "caption": "🎙️ The Job Offer Detective Podcast, episode 5: Joining-Bonus Jatin and the ₹25 Lakh CTC. ₹25 lakh on paper. ₹1.19 lakh a month in the bank. Where did the rest go? A one-time joining bonus, ESOPs he doesn't have yet, and the real fixed pay. Joining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #JoiningBonus #ESOP"
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 5: Joining-Bonus Jatin and the ₹25 Lakh CTC. ₹25 lakh on paper. ₹1.19 lakh a month in the bank. Where did the rest go? A one-time joining bonus, ESOPs he doesn't have yet, and the real fixed pay. Joining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #JoiningBonus #ESOP",
+   "ig_comment": "Guess: what share of Jatin's ₹25 lakh CTC reaches his bank every month? 👇 Offer X-Ray works it out from your own letter: link in bio."
   },
   {
    "id": "w5-li-headline",
@@ -890,7 +893,8 @@
     "fb"
    ],
    "thumb_ms": 1500,
-   "caption": "Your LinkedIn headline says 'Looking for opportunities'? So do lots of others. 😬 A simple formula: your role, your area, your strength. Like 'Relationship Manager | Retail Banking | HNI and CASA growth'. Fresher? Your degree, the role you want, and one skill: 'B.Com graduate | Aspiring financial analyst | Excel and Tally'. Keep it the same as your resume, because recruiters compare the two. Job Shift Careers isn't linked to or endorsed by LinkedIn.\n\nSend this to a friend whose headline needs help.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#LinkedInTips #LinkedInHeadline #PersonalBranding #JobSearch #Careers"
+   "caption": "Your LinkedIn headline says 'Looking for opportunities'? So do lots of others. 😬 A simple formula: your role, your area, your strength. Like 'Relationship Manager | Retail Banking | HNI and CASA growth'. Fresher? Your degree, the role you want, and one skill: 'B.Com graduate | Aspiring financial analyst | Excel and Tally'. Keep it the same as your resume, because recruiters compare the two. Job Shift Careers isn't linked to or endorsed by LinkedIn.\n\nSend this to a friend whose headline needs help.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#LinkedInTips #LinkedInHeadline #PersonalBranding #JobSearch #Careers",
+   "ig_comment": "Try the formula on yours: role | area | strength. Write your new headline below 👇"
   },
   {
    "id": "pod-ep5-clip1",
@@ -903,7 +907,8 @@
     "fb"
    ],
    "thumb_ms": 1000,
-   "caption": "₹25 lakh CTC. ₹1.19 lakh a month. 😳\n\nMeet Joining-Bonus Jatin, the guest on episode 5 of The Job Offer Detective Podcast. ₹25 lakh ÷ 12 is ₹2.08 lakh, but his first salary was ₹1,19,600. The full episode is on our profile.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+   "caption": "₹25 lakh CTC. ₹1.19 lakh a month. 😳\n\nMeet Joining-Bonus Jatin, the guest on episode 5 of The Job Offer Detective Podcast. ₹25 lakh ÷ 12 is ₹2.08 lakh, but his first salary was ₹1,19,600. The full episode is on our profile.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer",
+   "ig_comment": "₹25 lakh ÷ 12 = ₹2.08 lakh. Jatin got ₹1.19 lakh. Where do you think the rest went? 👇 Full episode on our profile."
   },
   {
    "id": "w5-xray-sign",
@@ -916,7 +921,8 @@
     "fb"
    ],
    "thumb_ms": 1500,
-   "caption": "Got an offer letter this month? Before you sign, X-ray it. ✍️ Upload the letter, or even a photo of it, and Offer X-Ray shows what reaches your bank every month. It also points out the variable pay, the joining bonus and every 'up to'. Two minutes now can save you a year of surprises. Link in bio.\n\nSend this to a friend with an offer in hand.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobOffer #OfferLetter #InHandSalary #Salary #OfferXRay"
+   "caption": "Got an offer letter this month? Before you sign, X-ray it. ✍️ Upload the letter, or even a photo of it, and Offer X-Ray shows what reaches your bank every month. It also points out the variable pay, the joining bonus and every 'up to'. Two minutes now can save you a year of surprises. Link in bio.\n\nSend this to a friend with an offer in hand.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobOffer #OfferLetter #InHandSalary #Salary #OfferXRay",
+   "ig_comment": "Which line in your offer letter confused you the most? 👇 Offer X-Ray explains each one: link in bio."
   },
   {
    "id": "pod-ep5-clip2",
@@ -929,7 +935,8 @@
     "fb"
    ],
    "thumb_ms": 1000,
-   "caption": "Read the joining bonus clause twice 🧐\n\nA joining bonus is paid once and taxed like salary, and many offers ask for all of it back if you leave within 12 months. So it's only really yours after a year. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+   "caption": "Read the joining bonus clause twice 🧐\n\nA joining bonus is paid once and taxed like salary, and many offers ask for all of it back if you leave within 12 months. So it's only really yours after a year. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer",
+   "ig_comment": "Does your offer ask for the joining bonus back if you leave early? 12 months, 18 or 24? 👇"
   },
   {
    "id": "w5-roast4",
@@ -942,7 +949,8 @@
     "fb"
    ],
    "thumb_ms": 1200,
-   "caption": "Resume Roast\n\n#4 🔥 The personal details edition. Father's name, mother's name, date of birth, marital status, religion, height… this is a resume, not a matrimonial profile. The fix: name, phone, email, city and your LinkedIn link. Most private jobs don't need the rest on a resume, and HR will ask later if they do. Photos can also trip up hiring software. Use the space for what you've done. Build yours in Resume Builder: link in bio.\n\nSend this to a friend whose resume lists their height.\n\nFollow for a new Detective case every Sunday 🕵️ #ResumeRoast #Resume #ResumeTips #Freshers #JobSearch"
+   "caption": "Resume Roast\n\n#4 🔥 The personal details edition. Father's name, mother's name, date of birth, marital status, religion, height… this is a resume, not a matrimonial profile. The fix: name, phone, email, city and your LinkedIn link. Most private jobs don't need the rest on a resume, and HR will ask later if they do. Photos can also trip up hiring software. Use the space for what you've done. Build yours in Resume Builder: link in bio.\n\nSend this to a friend whose resume lists their height.\n\nFollow for a new Detective case every Sunday 🕵️ #ResumeRoast #Resume #ResumeTips #Freshers #JobSearch",
+   "ig_comment": "What's the oddest thing you've ever seen on a resume? 😅 👇 Build a clean one in Resume Builder: link in bio."
   },
   {
    "id": "w5-case-exp-letter",
@@ -955,7 +963,8 @@
     "fb"
    ],
    "thumb_ms": 1500,
-   "caption": "🕵️ Case\n\n#5: The ₹15,000 Experience Letter. A two-year gap, and a friend who says: pay ₹15k and get an experience letter. The offer comes. Then the background check calls the company. 🚩 The clue: never buy an experience letter. A fake document can cost you the job, even after you've joined. Show your real dates and write one honest line for the gap.\n\nSend this to a friend who's thinking of 'adjusting' their experience.\n\nFollow for a new Detective case every Sunday 🕵️ #TheJobOfferDetective #BackgroundCheck #CareerGap #Resume #JobSearch"
+   "caption": "🕵️ Case\n\n#5: The ₹15,000 Experience Letter. A two-year gap, and a friend who says: pay ₹15k and get an experience letter. The offer comes. Then the background check calls the company. 🚩 The clue: never buy an experience letter. A fake document can cost you the job, even after you've joined. Show your real dates and write one honest line for the gap.\n\nSend this to a friend who's thinking of 'adjusting' their experience.\n\nFollow for a new Detective case every Sunday 🕵️ #TheJobOfferDetective #BackgroundCheck #CareerGap #Resume #JobSearch",
+   "ig_comment": "Has a career gap ever come up in an interview? How did you explain it? 👇"
   },
   {
    "id": "w6-guess-ceo",
@@ -968,7 +977,8 @@
     "fb"
    ],
    "thumb_ms": 2500,
-   "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play! IBM, Kotak, Jaguar Land Rover, Paytm, Kurkure. How many did you get? Comment your score 👇 Play this week's quiz in Chai Break: link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #IndianBusiness #Quiz #Careers"
+   "caption": "Guess the CEO 🧩 5 questions, answers at the end. Pause and play! IBM, Kotak, Jaguar Land Rover, Paytm, Kurkure. How many did you get? Comment your score 👇 Play this week's quiz in Chai Break: link in bio.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#GuessTheCEO #BusinessQuiz #IndianBusiness #Quiz #Careers",
+   "ig_comment": "Your score out of 5? No googling 😄 👇 This week's quiz is in Chai Break: link in bio."
   },
   {
    "id": "pod-ep5-clip3",
@@ -981,7 +991,8 @@
     "fb"
    ],
    "thumb_ms": 1000,
-   "caption": "Your ESOPs are worth ₹0. (For your budget.) 📉\n\nESOPs usually vest over three to four years, often with a one-year wait, and their value can go up or down. Plan your month on fixed pay only. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+   "caption": "Your ESOPs are worth ₹0. (For your budget.) 📉\n\nESOPs usually vest over three to four years, often with a one-year wait, and their value can go up or down. Plan your month on fixed pay only. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer",
+   "ig_comment": "Honest answer: do you count your ESOPs when you plan your monthly budget? Yes or no 👇"
   },
   {
    "id": "w6-kyr-appointment",
@@ -994,7 +1005,8 @@
     "fb"
    ],
    "thumb_ms": 1500,
-   "caption": "Working for months, but no appointment letter? 📄 Under the Labour Codes (the OSH Code, in force since 21 Nov 2025), every employer must issue an appointment letter to every employee. It sets out your terms, and it's usually where your notice period is written. Ask HR for it politely by email, and check it matches your offer letter: same salary, same terms. General information, not legal advice. Your case may differ. Ask Genie about offer and appointment letters: link in bio.\n\nSend this to a friend who never got one.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #LabourCodes #AppointmentLetter #HR #Jobs"
+   "caption": "Working for months, but no appointment letter? 📄 Under the Labour Codes (the OSH Code, in force since 21 Nov 2025), every employer must issue an appointment letter to every employee. It sets out your terms, and it's usually where your notice period is written. Ask HR for it politely by email, and check it matches your offer letter: same salary, same terms. General information, not legal advice. Your case may differ. Ask Genie about offer and appointment letters: link in bio.\n\nSend this to a friend who never got one.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#KnowYourRights #LabourCodes #AppointmentLetter #HR #Jobs",
+   "ig_comment": "Did you get an appointment letter at your current job? Yes / No / Still waiting 👇 General information, not legal advice."
   },
   {
    "id": "w6-inhand-1l",
@@ -1007,7 +1019,8 @@
     "fb"
    ],
    "thumb_ms": 900,
-   "caption": "₹1 lakh a month in your bank. What CTC do you ask for? 🤔 With all-fixed pay, about ₹14.8 lakh, not ₹12 lakh. The ladder: ₹30,000 a month needs about ₹4.2L CTC, ₹50,000 about ₹7L, ₹75,000 about ₹10.5L, and ₹1 lakh about ₹14.8L. Worked out with our app's own maths (basic 50%, PF and gratuity in CTC, new tax regime, Maharashtra). Your offer will differ. Find your own number in What CTC to ask: link in bio.\n\nSend this to a friend about to negotiate.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Salary #InHandSalary #CTC #SalaryNegotiation #JobSwitch"
+   "caption": "₹1 lakh a month in your bank. What CTC do you ask for? 🤔 With all-fixed pay, about ₹14.8 lakh, not ₹12 lakh. The ladder: ₹30,000 a month needs about ₹4.2L CTC, ₹50,000 about ₹7L, ₹75,000 about ₹10.5L, and ₹1 lakh about ₹14.8L. Worked out with our app's own maths (basic 50%, PF and gratuity in CTC, new tax regime, Maharashtra). Your offer will differ. Find your own number in What CTC to ask: link in bio.\n\nSend this to a friend about to negotiate.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Salary #InHandSalary #CTC #SalaryNegotiation #JobSwitch",
+   "ig_comment": "What monthly in-hand are you aiming for next? 👇 What CTC to ask works out the CTC for any amount: link in bio."
   },
   {
    "id": "w6-one-page",
@@ -1020,7 +1033,8 @@
     "fb"
    ],
    "thumb_ms": 1200,
-   "caption": "One page or two? 📄 Under about 5 years of experience: one page. More than that: two pages is fine. Recruiters skim, so cut anything that doesn't help you get this job, like Class 10 marks ten years into your career, every training you ever attended, or duties nobody asked about. Build a clean resume in Resume Builder: link in bio.\n\nSend this to a friend with a 3-page resume.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ResumeTips #ResumeFormat #JobSearch #Freshers"
+   "caption": "One page or two? 📄 Under about 5 years of experience: one page. More than that: two pages is fine. Recruiters skim, so cut anything that doesn't help you get this job, like Class 10 marks ten years into your career, every training you ever attended, or duties nobody asked about. Build a clean resume in Resume Builder: link in bio.\n\nSend this to a friend with a 3-page resume.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#Resume #ResumeTips #ResumeFormat #JobSearch #Freshers",
+   "ig_comment": "Team one page or team two pages? 👇"
   },
   {
    "id": "pod-ep5-clip4",
@@ -1033,7 +1047,8 @@
     "fb"
    ],
    "thumb_ms": 1000,
-   "caption": "Ask HR these 3 before you sign 👇\n\n1. What's fixed every month. 2. When the joining bonus is paid, and when you'd have to return it. 3. The ESOP letter: how many, when they vest, and what happens if you leave. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer"
+   "caption": "Ask HR these 3 before you sign 👇\n\n1. What's fixed every month. 2. When the joining bonus is paid, and when you'd have to return it. 3. The ESOP letter: how many, when they vest, and what happens if you leave. From episode 5 of The Job Offer Detective Podcast.\n\nJoining-Bonus Jatin is a made-up character.\n\nSend this to a friend with a jumbo CTC.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CTC #Salary #JobOffer",
+   "ig_comment": "Which of the 3 would you find hardest to ask HR: 1, 2 or 3? 👇 Save this for your next offer."
   },
   {
    "id": "pod-ep6",
@@ -1045,7 +1060,8 @@
     "ig"
    ],
    "thumb_ms": 1200,
-   "caption": "🎙️ The Job Offer Detective Podcast, episode 6: UPSC Uday and the Three-Year Gap. Three years of preparation. Zero years of job. And a resume with a hole in it. How to show a gap honestly, turn it into skills, and pick the right first jobs. UPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #UPSC #Resume"
+   "caption": "🎙️ The Job Offer Detective Podcast, episode 6: UPSC Uday and the Three-Year Gap. Three years of preparation. Zero years of job. And a resume with a hole in it. How to show a gap honestly, turn it into skills, and pick the right first jobs. UPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #UPSC #Resume",
+   "ig_comment": "Coming back after a break? What was yours for: exams, family, studies or something else? 👇 Full episode on our profile."
   },
   {
    "id": "w6-li-about",
@@ -1058,7 +1074,8 @@
     "fb"
    ],
    "thumb_ms": 1500,
-   "caption": "Empty LinkedIn About section? Or a copy-paste of your resume? 😬 Three lines are enough. Line 1: who you are, your role and years of experience. Line 2: your proof, one result with a number. Line 3: what you want next. Like: 'Relationship manager, six years in retail banking. Grew my CASA book 18% last year. Now looking to lead a wealth team.' Write it in first person, the way you'd say it. Job Shift Careers isn't linked to or endorsed by LinkedIn.\n\nSend this to a friend with an empty About section.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#LinkedInTips #LinkedInProfile #PersonalBranding #JobSearch #Careers"
+   "caption": "Empty LinkedIn About section? Or a copy-paste of your resume? 😬 Three lines are enough. Line 1: who you are, your role and years of experience. Line 2: your proof, one result with a number. Line 3: what you want next. Like: 'Relationship manager, six years in retail banking. Grew my CASA book 18% last year. Now looking to lead a wealth team.' Write it in first person, the way you'd say it. Job Shift Careers isn't linked to or endorsed by LinkedIn.\n\nSend this to a friend with an empty About section.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#LinkedInTips #LinkedInProfile #PersonalBranding #JobSearch #Careers",
+   "ig_comment": "Write your 3-line About below: who you are, one result with a number, what's next 👇"
   },
   {
    "id": "pod-ep6-clip1",
@@ -1071,7 +1088,8 @@
     "fb"
    ],
    "thumb_ms": 1000,
-   "caption": "3 years of UPSC. 0 years of job. 😅\n\nMeet UPSC Uday, the guest on episode 6 of The Job Offer Detective Podcast. Now he wants a private job, and his resume has a three-year hole. The full episode is on our profile.\n\nUPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #Resume #UPSC"
+   "caption": "3 years of UPSC. 0 years of job. 😅\n\nMeet UPSC Uday, the guest on episode 6 of The Job Offer Detective Podcast. Now he wants a private job, and his resume has a three-year hole. The full episode is on our profile.\n\nUPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #Resume #UPSC",
+   "ig_comment": "Ever had to explain a gap on your resume? What did you write? 👇"
   },
   {
    "id": "w6-tmay",
@@ -1084,7 +1102,8 @@
     "fb"
    ],
    "thumb_ms": 3000,
-   "caption": "'Tell me about yourself.' Please don't start with your school. 😅 Keep it to about a minute: your current role, two or three results you're proud of, and why this role is your next step. Skip the life story. Ask Genie to help you shape yours for your own job: link in bio.\n\nSend this to a friend with an interview tomorrow.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InterviewTips #TellMeAboutYourself #JobInterview #Freshers #AskGenie"
+   "caption": "'Tell me about yourself.' Please don't start with your school. 😅 Keep it to about a minute: your current role, two or three results you're proud of, and why this role is your next step. Skip the life story. Ask Genie to help you shape yours for your own job: link in bio.\n\nSend this to a friend with an interview tomorrow.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#InterviewTips #TellMeAboutYourself #JobInterview #Freshers #AskGenie",
+   "ig_comment": "How long is your 'Tell me about yourself' right now: under a minute or over? 👇 Ask Genie to shape yours: link in bio."
   },
   {
    "id": "w6-jan-switch",
@@ -1097,7 +1116,8 @@
     "fb"
    ],
    "thumb_ms": 1500,
-   "caption": "Planning to switch jobs in January? Start now, not after New Year. 📅 1. Update your resume with this year's results while you still remember the numbers. 2. Paste it into Job Finder and tell it the job you want next. 3. X-ray every offer before you sign. Then in January you're choosing, not searching. All three are in one place: link in bio.\n\nSend this to a friend who says 'next year pakka'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobSwitch #NewYearNewJob #JobSearch #CareerGoals #Resume"
+   "caption": "Planning to switch jobs in January? Start now, not after New Year. 📅 1. Update your resume with this year's results while you still remember the numbers. 2. Paste it into Job Finder and tell it the job you want next. 3. X-ray every offer before you sign. Then in January you're choosing, not searching. All three are in one place: link in bio.\n\nSend this to a friend who says 'next year pakka'.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#JobSwitch #NewYearNewJob #JobSearch #CareerGoals #Resume",
+   "ig_comment": "Is a switch on your plan for January? Yes / Maybe / Next year pakka 😄 👇"
   },
   {
    "id": "pod-ep6-clip2",
@@ -1110,7 +1130,8 @@
     "fb"
    ],
    "thumb_ms": 1000,
-   "caption": "Never stretch dates to hide a gap 🚩\n\nBackground checks call your old companies, and a stretched date can cost you the job, even after you join. Show the real dates and give the gap one honest line, like: Career break, civil services preparation, 2023–2026. From episode 6 of The Job Offer Detective Podcast.\n\nUPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #Resume #UPSC"
+   "caption": "Never stretch dates to hide a gap 🚩\n\nBackground checks call your old companies, and a stretched date can cost you the job, even after you join. Show the real dates and give the gap one honest line, like: Career break, civil services preparation, 2023–2026. From episode 6 of The Job Offer Detective Podcast.\n\nUPSC Uday is a made-up character.\n\nSend this to a friend coming back after a break.\n\nFollow for a new Detective case every Sunday 🕵️\n\n#TheJobOfferDetective #Podcast #CareerGap #Resume #UPSC",
+   "ig_comment": "What one honest line would you write for your gap? 👇"
   },
   {
    "id": "w6-roast5",
@@ -1123,7 +1144,8 @@
     "fb"
    ],
    "thumb_ms": 1200,
-   "caption": "Resume Roast\n\n#5 🔥 'cutiepie007@…' 'Hobbies: listening music, watching movies, sleeping.' And 3 pages, for a fresher. The fix: an email with your name. Hobbies only if they show something (ran a half marathon? keep it). And one page if you have under about 5 years of experience. Resume Builder: one clean column, and it never makes anything up. Link in bio.\n\nSend this to a friend whose email is still from school.\n\nFollow for a new Detective case every Sunday 🕵️ #ResumeRoast #Resume #ResumeTips #Freshers #JobSearch"
+   "caption": "Resume Roast\n\n#5 🔥 'cutiepie007@…' 'Hobbies: listening music, watching movies, sleeping.' And 3 pages, for a fresher. The fix: an email with your name. Hobbies only if they show something (ran a half marathon? keep it). And one page if you have under about 5 years of experience. Resume Builder: one clean column, and it never makes anything up. Link in bio.\n\nSend this to a friend whose email is still from school.\n\nFollow for a new Detective case every Sunday 🕵️ #ResumeRoast #Resume #ResumeTips #Freshers #JobSearch",
+   "ig_comment": "Be honest: does the email on your resume have your name in it? Yes or no 😅 👇 (Don't post your email here!)"
   },
   {
    "id": "w6-case-shrinking",
@@ -1136,7 +1158,8 @@
     "fb"
    ],
    "thumb_ms": 1500,
-   "caption": "🕵️ Case\n\n#6: The Shrinking In-Hand. Same job, same ₹12 lakh CTC, but ₹5,060 less in the bank this month. 😳 The clue: under the Labour Codes, basic and similar pay must be at least half of your pay when PF and gratuity are worked out. So your basic may go up, and with it your PF and gratuity. In this example, ₹4,216 more goes into your PF every month (your share and your company's). Less in your pocket today, more in your savings later. Example: ₹12L CTC, PF on full basic, gratuity in CTC, new tax regime, Maharashtra. Your payslip will differ.\n\nSend this to a friend whose salary just changed.\n\nFollow for a new Detective case every Sunday 🕵️ #TheJobOfferDetective #LabourCodes #Salary #PF #InHandSalary"
+   "caption": "🕵️ Case\n\n#6: The Shrinking In-Hand. Same job, same ₹12 lakh CTC, but ₹5,060 less in the bank this month. 😳 The clue: under the Labour Codes, basic and similar pay must be at least half of your pay when PF and gratuity are worked out. So your basic may go up, and with it your PF and gratuity. In this example, ₹4,216 more goes into your PF every month (your share and your company's). Less in your pocket today, more in your savings later. Example: ₹12L CTC, PF on full basic, gratuity in CTC, new tax regime, Maharashtra. Your payslip will differ.\n\nSend this to a friend whose salary just changed.\n\nFollow for a new Detective case every Sunday 🕵️ #TheJobOfferDetective #LabourCodes #Salary #PF #InHandSalary",
+   "ig_comment": "Did your in-hand change after the Labour Codes? Up, down or the same? 👇 Check yours in Offer X-Ray: link in bio."
   }
  ]
 }
