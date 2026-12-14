@@ -861,9 +861,18 @@
     }
   },
   "w6-guess-ceo": {
-    "ig_error": "Meta said no (POST 17841409529497261/media): An unknown error has occurred. [code 1]",
     "ig_tries": 2,
-    "fb_error": "Facebook couldn't fetch the video: Unable to fetch media from URL, got status code: 403 Restricted by robots.txt",
-    "fb_tries": 2
+    "fb_tries": 2,
+    "ig": {
+      "id": "17982130572158868",
+      "link": "https://www.instagram.com/reel/Dg60U-0zUzw/",
+      "at": "2026-12-14T06:33:26.888Z",
+      "comment": "17917427946589483"
+    },
+    "fb": {
+      "id": "1931725894477734",
+      "link": "https://www.facebook.com/reel/1931725894477734",
+      "at": "2026-12-14T06:33:38.443Z"
+    }
   }
 }
