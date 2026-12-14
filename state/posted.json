@@ -862,8 +862,8 @@
   },
   "w6-guess-ceo": {
     "ig_error": "Meta said no (POST 17841409529497261/media): An unknown error has occurred. [code 1]",
-    "ig_tries": 1,
+    "ig_tries": 2,
     "fb_error": "Facebook couldn't fetch the video: Unable to fetch media from URL, got status code: 403 Restricted by robots.txt",
-    "fb_tries": 1
+    "fb_tries": 2
   }
 }
